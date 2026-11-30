@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-11-30T13:04:22+00:00",
-  "pobrano_lokalnie": "2026-11-30T14:04:22+01:00",
+  "pobrano_utc": "2026-11-30T13:34:22+00:00",
+  "pobrano_lokalnie": "2026-11-30T14:34:22+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 11,
-  "zdarzen_przy_trasach": 8,
+  "zdarzen_w_prostokacie": 14,
+  "zdarzen_przy_trasach": 11,
   "zuzycie_miesieczne": {
     "miesiac": "2026-11",
-    "zapytan": 740,
+    "zapytan": 741,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -30,14 +30,14 @@
       "kategoria": 8,
       "kategoria_nazwa": "zamkniecie",
       "waga": 4,
-      "od": "Kilińskiego (Sikorskiego)",
-      "do": "Al. Solidarności (Sikorskiego)",
+      "od": "Al. Solidarności (Sikorskiego)",
+      "do": "Kilińskiego (Sikorskiego)",
       "drogi": [
         "310"
       ],
       "opoznienie_s": null,
-      "dlugosc_m": 111,
-      "od_kiedy": "2026-03-31T04:47:30Z",
+      "dlugosc_m": 94,
+      "od_kiedy": "2026-03-31T04:33:30Z",
       "do_kiedy": "",
       "obie_strony": true
     },
@@ -60,16 +60,16 @@
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 3,
-      "od": "Śrem ul. Piłsudskiego (434) (432)",
+      "od": "Mechlin (432)",
       "do": "Śrem ul. Gostyńska (434) (432)",
       "drogi": [
         "432",
         "434"
       ],
-      "opoznienie_s": 917,
-      "dlugosc_m": 3920,
+      "opoznienie_s": 2138,
+      "dlugosc_m": 3939,
       "od_kiedy": "2026-11-30T12:47:15Z",
-      "do_kiedy": "2026-11-30T13:39:15Z"
+      "do_kiedy": "2026-11-30T15:12:45Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
@@ -79,38 +79,10 @@
       "od": "Stanisława Wojciechowskiego",
       "do": "Kawcze",
       "drogi": [],
-      "opoznienie_s": 915,
+      "opoznienie_s": 1276,
       "dlugosc_m": 609,
       "od_kiedy": "2026-11-30T11:59:15Z",
-      "do_kiedy": "2026-11-30T13:53:15Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Zbrudzewo (434)",
-      "do": "Śrem ul. Piłsudskiego (432) (434)",
-      "drogi": [
-        "434"
-      ],
-      "opoznienie_s": 263,
-      "dlugosc_m": 586,
-      "od_kiedy": "2026-11-30T12:59:15Z",
-      "do_kiedy": "2026-11-30T13:27:15Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Marszałka Józefa Piłsudskiego",
-      "do": "Rondo Premiera Stanisława Mikołajczyka",
-      "drogi": [],
-      "opoznienie_s": 136,
-      "dlugosc_m": 196,
-      "od_kiedy": "2026-11-30T12:56:15Z",
-      "do_kiedy": "2026-11-30T13:24:15Z"
+      "do_kiedy": "2026-11-30T14:49:45Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
@@ -123,10 +95,81 @@
         "432",
         "434"
       ],
-      "opoznienie_s": 99,
-      "dlugosc_m": 229,
-      "od_kiedy": "2026-11-30T12:54:45Z",
-      "do_kiedy": "2026-11-30T13:27:15Z"
+      "opoznienie_s": 935,
+      "dlugosc_m": 940,
+      "od_kiedy": "2026-11-30T13:17:15Z",
+      "do_kiedy": "2026-11-30T14:37:45Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Zbrudzewo (434)",
+      "do": "Śrem ul. Piłsudskiego (432) (434)",
+      "drogi": [
+        "434"
+      ],
+      "opoznienie_s": 582,
+      "dlugosc_m": 586,
+      "od_kiedy": "2026-11-30T12:59:15Z",
+      "do_kiedy": "2026-11-30T14:08:45Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Józefa Piłsudskiego",
+      "do": "Rondo Premiera Stanisława Mikołajczyka",
+      "drogi": [],
+      "opoznienie_s": 345,
+      "dlugosc_m": 468,
+      "od_kiedy": "2026-11-30T12:56:15Z",
+      "do_kiedy": "2026-11-30T13:56:45Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Borgowo (434)",
+      "do": "Śrem ul. Gostyńska (432) (434)",
+      "drogi": [
+        "434"
+      ],
+      "opoznienie_s": 213,
+      "dlugosc_m": 647,
+      "od_kiedy": "2026-11-30T13:10:15Z",
+      "do_kiedy": "2026-11-30T13:53:45Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Plac 20 Października / Szewska",
+      "do": "Józefa Piłsudskiego",
+      "drogi": [],
+      "opoznienie_s": 149,
+      "dlugosc_m": 72,
+      "od_kiedy": "2026-11-30T13:30:15Z",
+      "do_kiedy": "2026-11-30T13:52:45Z"
+    },
+    {
+      "opis": "Korek",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 2,
+      "od": "Śrem ul. Gostyńska (434) (432)",
+      "do": "Śrem ul. Gostyńska (432)",
+      "drogi": [
+        "432"
+      ],
+      "opoznienie_s": 139,
+      "dlugosc_m": 773,
+      "od_kiedy": "2026-11-30T13:27:45Z",
+      "do_kiedy": "2026-11-30T13:56:45Z"
     }
   ]
 }
