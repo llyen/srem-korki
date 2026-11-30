@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-11-30T07:04:25+00:00",
-  "pobrano_lokalnie": "2026-11-30T08:04:25+01:00",
+  "pobrano_utc": "2026-11-30T07:34:21+00:00",
+  "pobrano_lokalnie": "2026-11-30T08:34:21+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 12,
-  "zdarzen_przy_trasach": 8,
+  "zdarzen_w_prostokacie": 8,
+  "zdarzen_przy_trasach": 5,
   "zuzycie_miesieczne": {
     "miesiac": "2026-11",
-    "zapytan": 730,
+    "zapytan": 731,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -66,70 +66,23 @@
         "432",
         "434"
       ],
-      "opoznienie_s": 1314,
-      "dlugosc_m": 3939,
+      "opoznienie_s": 675,
+      "dlugosc_m": 3316,
       "od_kiedy": "2026-11-30T05:46:45Z",
-      "do_kiedy": "2026-11-30T08:07:45Z"
+      "do_kiedy": "2026-11-30T08:00:15Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 3,
-      "od": "Borgowo (434)",
-      "do": "Śrem ul. Gostyńska (432) (434)",
-      "drogi": [
-        "434"
-      ],
-      "opoznienie_s": 196,
-      "dlugosc_m": 799,
-      "od_kiedy": "2026-11-30T06:30:45Z",
-      "do_kiedy": "2026-11-30T07:29:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Mechlin (432)",
-      "do": "Śrem ul. Piłsudskiego (434) (432)",
-      "drogi": [
-        "432"
-      ],
-      "opoznienie_s": 146,
-      "dlugosc_m": 133,
-      "od_kiedy": "2026-11-30T07:00:45Z",
-      "do_kiedy": "2026-11-30T07:22:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Śrem ul. Bora-Komorowskiego (432)",
-      "do": "Śrem ul. Grunwaldzka (310) (432)",
-      "drogi": [
-        "432"
-      ],
-      "opoznienie_s": 138,
-      "dlugosc_m": 359,
-      "od_kiedy": "2026-11-30T06:44:45Z",
-      "do_kiedy": "2026-11-30T07:23:45Z"
-    },
-    {
-      "opis": "Korek",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 2,
-      "od": "Śrem ul. Gostyńska (434) (432)",
-      "do": "Śrem ul. Gostyńska (432)",
-      "drogi": [
-        "432"
-      ],
-      "opoznienie_s": 157,
-      "dlugosc_m": 800,
-      "od_kiedy": "2026-11-30T06:50:45Z",
-      "do_kiedy": "2026-11-30T07:22:45Z"
+      "od": "Stanisława Wojciechowskiego",
+      "do": "Kawcze",
+      "drogi": [],
+      "opoznienie_s": 289,
+      "dlugosc_m": 301,
+      "od_kiedy": "2026-11-30T07:09:15Z",
+      "do_kiedy": "2026-11-30T07:53:15Z"
     }
   ]
 }
