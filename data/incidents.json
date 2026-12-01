@@ -1,6 +1,6 @@
 {
-  "pobrano_utc": "2026-12-01T15:04:23+00:00",
-  "pobrano_lokalnie": "2026-12-01T16:04:23+01:00",
+  "pobrano_utc": "2026-12-01T15:34:23+00:00",
+  "pobrano_lokalnie": "2026-12-01T16:34:23+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
@@ -8,7 +8,7 @@
   "zdarzen_przy_trasach": 11,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 19,
+    "zapytan": 20,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -46,12 +46,12 @@
       "kategoria": 8,
       "kategoria_nazwa": "zamkniecie",
       "waga": 4,
-      "od": "Józefa Piłsudskiego",
-      "do": "Księdza Jerzego Popiełuszki",
+      "od": "Księdza Jerzego Popiełuszki",
+      "do": "Józefa Piłsudskiego",
       "drogi": [],
       "opoznienie_s": null,
       "dlugosc_m": 79,
-      "od_kiedy": "2026-07-31T08:11:30Z",
+      "od_kiedy": "2026-07-30T18:09:30Z",
       "do_kiedy": "",
       "obie_strony": true
     },
@@ -66,10 +66,23 @@
         "432",
         "434"
       ],
-      "opoznienie_s": 1241,
+      "opoznienie_s": 926,
       "dlugosc_m": 3939,
       "od_kiedy": "2026-12-01T12:49:15Z",
-      "do_kiedy": "2026-12-01T16:03:45Z"
+      "do_kiedy": "2026-12-01T16:04:45Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Stanisława Wojciechowskiego",
+      "do": "Kawcze",
+      "drogi": [],
+      "opoznienie_s": 744,
+      "dlugosc_m": 609,
+      "od_kiedy": "2026-12-01T13:06:45Z",
+      "do_kiedy": "2026-12-01T16:18:45Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
@@ -81,23 +94,10 @@
       "drogi": [
         "434"
       ],
-      "opoznienie_s": 760,
-      "dlugosc_m": 586,
+      "opoznienie_s": 624,
+      "dlugosc_m": 985,
       "od_kiedy": "2026-12-01T13:19:45Z",
-      "do_kiedy": "2026-12-01T15:44:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Stanisława Wojciechowskiego",
-      "do": "Kawcze",
-      "drogi": [],
-      "opoznienie_s": 727,
-      "dlugosc_m": 609,
-      "od_kiedy": "2026-12-01T13:06:45Z",
-      "do_kiedy": "2026-12-01T15:26:45Z"
+      "do_kiedy": "2026-12-01T16:09:45Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
@@ -107,10 +107,25 @@
       "od": "Józefa Piłsudskiego",
       "do": "Rondo Premiera Stanisława Mikołajczyka",
       "drogi": [],
-      "opoznienie_s": 417,
-      "dlugosc_m": 454,
+      "opoznienie_s": 365,
+      "dlugosc_m": 468,
       "od_kiedy": "2026-12-01T13:23:15Z",
-      "do_kiedy": "2026-12-01T15:24:45Z"
+      "do_kiedy": "2026-12-01T16:02:45Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Borgowo (434)",
+      "do": "Śrem ul. Gostyńska (432) (434)",
+      "drogi": [
+        "434"
+      ],
+      "opoznienie_s": 312,
+      "dlugosc_m": 799,
+      "od_kiedy": "2026-12-01T14:16:45Z",
+      "do_kiedy": "2026-12-01T15:56:45Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
@@ -123,40 +138,10 @@
         "432",
         "434"
       ],
-      "opoznienie_s": 286,
+      "opoznienie_s": 132,
       "dlugosc_m": 517,
-      "od_kiedy": "2026-12-01T13:53:15Z",
-      "do_kiedy": "2026-12-01T15:22:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Borgowo (434)",
-      "do": "Śrem ul. Gostyńska (432) (434)",
-      "drogi": [
-        "434"
-      ],
-      "opoznienie_s": 223,
-      "dlugosc_m": 799,
-      "od_kiedy": "2026-12-01T14:16:45Z",
-      "do_kiedy": "2026-12-01T15:23:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Powstańców Wielkopolskich (Gostyńska)",
-      "do": "Staszica (Gostyńska)",
-      "drogi": [
-        "432"
-      ],
-      "opoznienie_s": 128,
-      "dlugosc_m": 295,
-      "od_kiedy": "2026-12-01T14:58:15Z",
-      "do_kiedy": "2026-12-01T15:22:45Z"
+      "od_kiedy": "2026-12-01T15:15:15Z",
+      "do_kiedy": "2026-12-01T16:00:45Z"
     },
     {
       "opis": "Korek",
@@ -164,14 +149,27 @@
       "kategoria_nazwa": "korek",
       "waga": 2,
       "od": "Śrem ul. Gostyńska (434) (432)",
-      "do": "Śrem ul. Gostyńska (432)",
+      "do": "Śrem ul. Staszica (432)",
       "drogi": [
         "432"
       ],
-      "opoznienie_s": 128,
-      "dlugosc_m": 800,
+      "opoznienie_s": 167,
+      "dlugosc_m": 984,
       "od_kiedy": "2026-12-01T14:45:45Z",
-      "do_kiedy": "2026-12-01T15:22:45Z"
+      "do_kiedy": "2026-12-01T15:52:45Z"
+    },
+    {
+      "opis": "Korek",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 2,
+      "od": "Śrem ul. Staszica (432)",
+      "do": "Śrem ul. Grunwaldzka (310) (432)",
+      "drogi": [],
+      "opoznienie_s": 113,
+      "dlugosc_m": 702,
+      "od_kiedy": "2026-12-01T15:28:45Z",
+      "do_kiedy": "2026-12-01T15:52:45Z"
     }
   ]
 }
