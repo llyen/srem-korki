@@ -1,16 +1,16 @@
 {
   "min_probek": 3,
-  "pomiarow_lacznie": 47171,
+  "pomiarow_lacznie": 47179,
   "pomiarow_trasy_wycofane": 62,
   "pomiarow_trasy": {
-    "obwodnica-plac20": 5891,
-    "od-czmonia-plac20": 5886,
-    "od-srody-plac20": 5889,
-    "od-gostynia-staszica": 5889,
-    "od-leszna-most-bp": 5889,
-    "od-czempinia-rondo-ak": 5888,
-    "objazd-gostynska": 5891,
-    "wyjazd-plac20-czmon": 5886
+    "obwodnica-plac20": 5892,
+    "od-czmonia-plac20": 5887,
+    "od-srody-plac20": 5890,
+    "od-gostynia-staszica": 5890,
+    "od-leszna-most-bp": 5890,
+    "od-czempinia-rondo-ak": 5889,
+    "objazd-gostynska": 5892,
+    "wyjazd-plac20-czmon": 5887
   },
   "dni_pomiarowe": 92,
   "od": "2026-09-01",
@@ -19,7 +19,7 @@
     "obwodnica-plac20": {
       "2-10": {
         "mediana_opoznienia_s": 13,
-        "probek": 40
+        "probek": 41
       },
       "2-12": {
         "mediana_opoznienia_s": 16,
@@ -777,7 +777,7 @@
       },
       "2-10": {
         "mediana_opoznienia_s": 44,
-        "probek": 36
+        "probek": 37
       },
       "2-11": {
         "mediana_opoznienia_s": 43,
@@ -807,7 +807,7 @@
     "od-srody-plac20": {
       "2-10": {
         "mediana_opoznienia_s": 29,
-        "probek": 38
+        "probek": 39
       },
       "2-12": {
         "mediana_opoznienia_s": 28,
@@ -1201,7 +1201,7 @@
     "od-gostynia-staszica": {
       "2-10": {
         "mediana_opoznienia_s": 46,
-        "probek": 38
+        "probek": 39
       },
       "2-12": {
         "mediana_opoznienia_s": 57,
@@ -1594,8 +1594,8 @@
     },
     "od-leszna-most-bp": {
       "2-10": {
-        "mediana_opoznienia_s": 172,
-        "probek": 37
+        "mediana_opoznienia_s": 171,
+        "probek": 38
       },
       "2-12": {
         "mediana_opoznienia_s": 181,
@@ -1989,7 +1989,7 @@
     "od-czempinia-rondo-ak": {
       "2-10": {
         "mediana_opoznienia_s": 90,
-        "probek": 38
+        "probek": 39
       },
       "2-12": {
         "mediana_opoznienia_s": 93,
@@ -2382,8 +2382,8 @@
     },
     "objazd-gostynska": {
       "2-10": {
-        "mediana_opoznienia_s": 60,
-        "probek": 40
+        "mediana_opoznienia_s": 61,
+        "probek": 41
       },
       "2-12": {
         "mediana_opoznienia_s": 101,
@@ -3141,7 +3141,7 @@
       },
       "2-10": {
         "mediana_opoznienia_s": 38,
-        "probek": 36
+        "probek": 37
       },
       "2-11": {
         "mediana_opoznienia_s": 41,
