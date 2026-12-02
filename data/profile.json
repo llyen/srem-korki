@@ -1,16 +1,16 @@
 {
   "min_probek": 3,
-  "pomiarow_lacznie": 48027,
+  "pomiarow_lacznie": 48035,
   "pomiarow_trasy_wycofane": 62,
   "pomiarow_trasy": {
-    "obwodnica-plac20": 5998,
-    "od-czmonia-plac20": 5993,
-    "od-srody-plac20": 5996,
-    "od-gostynia-staszica": 5996,
-    "od-leszna-most-bp": 5996,
-    "od-czempinia-rondo-ak": 5995,
-    "objazd-gostynska": 5998,
-    "wyjazd-plac20-czmon": 5993
+    "obwodnica-plac20": 5999,
+    "od-czmonia-plac20": 5994,
+    "od-srody-plac20": 5997,
+    "od-gostynia-staszica": 5997,
+    "od-leszna-most-bp": 5997,
+    "od-czempinia-rondo-ak": 5996,
+    "objazd-gostynska": 5999,
+    "wyjazd-plac20-czmon": 5994
   },
   "dni_pomiarowe": 93,
   "od": "2026-09-01",
@@ -91,7 +91,7 @@
       },
       "3-19": {
         "mediana_opoznienia_s": 6,
-        "probek": 41
+        "probek": 42
       },
       "4-6": {
         "mediana_opoznienia_s": 12,
@@ -476,8 +476,8 @@
         "probek": 41
       },
       "3-19": {
-        "mediana_opoznienia_s": 20,
-        "probek": 41
+        "mediana_opoznienia_s": 19,
+        "probek": 42
       },
       "4-6": {
         "mediana_opoznienia_s": 55,
@@ -879,7 +879,7 @@
       },
       "3-19": {
         "mediana_opoznienia_s": 14,
-        "probek": 41
+        "probek": 42
       },
       "4-6": {
         "mediana_opoznienia_s": 34,
@@ -1272,8 +1272,8 @@
         "probek": 41
       },
       "3-19": {
-        "mediana_opoznienia_s": 27,
-        "probek": 41
+        "mediana_opoznienia_s": 26,
+        "probek": 42
       },
       "4-6": {
         "mediana_opoznienia_s": 27,
@@ -1666,8 +1666,8 @@
         "probek": 41
       },
       "3-19": {
-        "mediana_opoznienia_s": 104,
-        "probek": 41
+        "mediana_opoznienia_s": 103,
+        "probek": 42
       },
       "4-6": {
         "mediana_opoznienia_s": 109,
@@ -2061,7 +2061,7 @@
       },
       "3-19": {
         "mediana_opoznienia_s": 48,
-        "probek": 41
+        "probek": 42
       },
       "4-6": {
         "mediana_opoznienia_s": 55,
@@ -2454,8 +2454,8 @@
         "probek": 41
       },
       "3-19": {
-        "mediana_opoznienia_s": 41,
-        "probek": 41
+        "mediana_opoznienia_s": 39,
+        "probek": 42
       },
       "4-6": {
         "mediana_opoznienia_s": 30,
@@ -2840,8 +2840,8 @@
         "probek": 41
       },
       "3-19": {
-        "mediana_opoznienia_s": 21,
-        "probek": 41
+        "mediana_opoznienia_s": 20,
+        "probek": 42
       },
       "4-6": {
         "mediana_opoznienia_s": 56,
