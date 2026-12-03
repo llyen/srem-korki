@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-12-03T05:34:22+00:00",
-  "pobrano_lokalnie": "2026-12-03T06:34:22+01:00",
+  "pobrano_utc": "2026-12-03T06:04:23+00:00",
+  "pobrano_lokalnie": "2026-12-03T07:04:23+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 20,
-  "zdarzen_przy_trasach": 17,
+  "zdarzen_w_prostokacie": 24,
+  "zdarzen_przy_trasach": 19,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 52,
+    "zapytan": 53,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -23,34 +23,6 @@
       "opoznienie_s": null,
       "dlugosc_m": 758,
       "od_kiedy": "2026-07-29T17:39:30Z",
-      "do_kiedy": ""
-    },
-    {
-      "opis": "Zamknięto",
-      "kategoria": 8,
-      "kategoria_nazwa": "zamkniecie",
-      "waga": 4,
-      "od": "Śrem Al. Solidarności (310)",
-      "do": "Śrem ul. Astrowa (310)",
-      "drogi": [
-        "310"
-      ],
-      "opoznienie_s": null,
-      "dlugosc_m": 163,
-      "od_kiedy": "2026-12-03T05:25:15Z",
-      "do_kiedy": ""
-    },
-    {
-      "opis": "Zamknięto",
-      "kategoria": 8,
-      "kategoria_nazwa": "zamkniecie",
-      "waga": 4,
-      "od": "Śrem ul. Chełmońskiego (310)",
-      "do": "Śrem Al. Solidarności (310)",
-      "drogi": [],
-      "opoznienie_s": null,
-      "dlugosc_m": 194,
-      "od_kiedy": "2026-12-03T05:24:45Z",
       "do_kiedy": ""
     },
     {
@@ -88,145 +60,191 @@
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 3,
-      "od": "Nochowo (432)",
-      "do": "Śrem ul. 1 Maja (432)",
+      "od": "Śrem ul. Kilińskiego (432) (310)",
+      "do": "Śrem ul. Chełmońskiego (310)",
+      "drogi": [],
+      "opoznienie_s": 688,
+      "dlugosc_m": 809,
+      "od_kiedy": "2026-12-03T05:41:15Z",
+      "do_kiedy": "2026-12-03T06:30:15Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Pistacjowa / Polna",
+      "do": "Średzka",
+      "drogi": [],
+      "opoznienie_s": 381,
+      "dlugosc_m": 1973,
+      "od_kiedy": "2026-12-03T05:22:45Z",
+      "do_kiedy": "2026-12-03T06:31:15Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Grunwaldzka (Kilińskiego)",
+      "do": "Powstańców Wielkopolskich (Kilińskiego)",
       "drogi": [
         "432"
       ],
-      "opoznienie_s": 801,
-      "dlugosc_m": 2534,
-      "od_kiedy": "2026-12-03T04:48:15Z",
-      "do_kiedy": "2026-12-03T06:21:15Z"
+      "opoznienie_s": 164,
+      "dlugosc_m": 418,
+      "od_kiedy": "2026-12-03T05:44:45Z",
+      "do_kiedy": "2026-12-03T06:23:15Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 3,
-      "od": "Śrem",
-      "do": "Generała Władysława Sikorskiego",
-      "drogi": [],
-      "opoznienie_s": 557,
-      "dlugosc_m": 252,
-      "od_kiedy": "2026-12-03T05:30:15Z",
-      "do_kiedy": "2026-12-03T06:13:15Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Kilińskiego (Sikorskiego)",
-      "do": "Al. Solidarności (Sikorskiego)",
+      "od": "Al. Solidarności (Sikorskiego)",
+      "do": "Kilińskiego (Sikorskiego)",
       "drogi": [
-        "310"
-      ],
-      "opoznienie_s": 469,
-      "dlugosc_m": 355,
-      "od_kiedy": "2026-12-03T04:51:15Z",
-      "do_kiedy": "2026-12-03T05:59:15Z",
-      "obie_strony": true
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Śrem ul. Astrowa (310)",
-      "do": "Śrem Al. Solidarności (310)",
-      "drogi": [
-        "310"
-      ],
-      "opoznienie_s": 179,
-      "dlugosc_m": 509,
-      "od_kiedy": "2026-12-03T05:24:45Z",
-      "do_kiedy": "2026-12-03T05:53:15Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Śrem ul. Liliowa (310)",
-      "do": "Szymanowo (310)",
-      "drogi": [
-        "310"
-      ],
-      "opoznienie_s": 173,
-      "dlugosc_m": 1079,
-      "od_kiedy": "2026-12-03T05:26:15Z",
-      "do_kiedy": "2026-12-03T05:53:15Z"
-    },
-    {
-      "opis": "Korek",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 2,
-      "od": "Śrem Al. Solidarności (310)",
-      "do": "Śrem ul. Kilińskiego (432) (310)",
-      "drogi": [],
-      "opoznienie_s": 204,
-      "dlugosc_m": 1081,
-      "od_kiedy": "2026-12-03T05:19:45Z",
-      "do_kiedy": "2026-12-03T05:53:15Z"
-    },
-    {
-      "opis": "Korek",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 2,
-      "od": "Dąbrowska",
-      "do": "Luciny",
-      "drogi": [],
-      "opoznienie_s": 188,
-      "dlugosc_m": 2061,
-      "od_kiedy": "2026-12-03T05:13:15Z",
-      "do_kiedy": "2026-12-03T05:53:15Z"
-    },
-    {
-      "opis": "Korek",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 2,
-      "od": "Wyrzeka ul. Szkolna (432)",
-      "do": "Nochowo (432)",
-      "drogi": [
+        "310",
         "432"
       ],
-      "opoznienie_s": 173,
-      "dlugosc_m": 1697,
-      "od_kiedy": "2026-12-03T05:32:45Z",
-      "do_kiedy": "2026-12-03T05:53:15Z"
+      "opoznienie_s": 155,
+      "dlugosc_m": 583,
+      "od_kiedy": "2026-12-03T05:59:45Z",
+      "do_kiedy": "2026-12-03T06:23:15Z"
     },
     {
-      "opis": "Powolny ruch drogowy",
+      "opis": "Korek",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
-      "waga": 1,
-      "od": "Śrem ul. Piłsudskiego (432) (434)",
+      "waga": 2,
+      "od": "Czmoń (434)",
       "do": "Kórnik (431) (434)",
       "drogi": [
         "434"
       ],
-      "opoznienie_s": 1179,
-      "dlugosc_m": 15669,
+      "opoznienie_s": 971,
+      "dlugosc_m": 7661,
       "od_kiedy": "2026-12-03T04:41:15Z",
-      "do_kiedy": "2026-12-03T06:18:15Z"
+      "do_kiedy": "2026-12-03T06:57:15Z"
+    },
+    {
+      "opis": "Korek",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 2,
+      "od": "Śrem ul. Chełmońskiego (310)",
+      "do": "Manieczki ul. Borecka (310)",
+      "drogi": [
+        "310"
+      ],
+      "opoznienie_s": 609,
+      "dlugosc_m": 4848,
+      "od_kiedy": "2026-12-03T05:26:15Z",
+      "do_kiedy": "2026-12-03T06:41:15Z"
+    },
+    {
+      "opis": "Korek",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 2,
+      "od": "Mechlin (432)",
+      "do": "Śrem ul. Gostyńska (434) (432)",
+      "drogi": [
+        "432",
+        "434"
+      ],
+      "opoznienie_s": 488,
+      "dlugosc_m": 3928,
+      "od_kiedy": "2026-12-03T05:39:15Z",
+      "do_kiedy": "2026-12-03T06:32:15Z"
+    },
+    {
+      "opis": "Korek",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 2,
+      "od": "Nochowo (432)",
+      "do": "Śrem ul. Grunwaldzka (310) (432)",
+      "drogi": [
+        "432"
+      ],
+      "opoznienie_s": 473,
+      "dlugosc_m": 2404,
+      "od_kiedy": "2026-12-03T04:48:15Z",
+      "do_kiedy": "2026-12-03T06:32:15Z"
+    },
+    {
+      "opis": "Korek",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 2,
+      "od": "Ostrowo (434)",
+      "do": "Śrem ul. Gostyńska (432) (434)",
+      "drogi": [
+        "434"
+      ],
+      "opoznienie_s": 389,
+      "dlugosc_m": 2484,
+      "od_kiedy": "2026-12-03T05:45:15Z",
+      "do_kiedy": "2026-12-03T06:29:15Z"
+    },
+    {
+      "opis": "Korek",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 2,
+      "od": "Szymanowo (310)",
+      "do": "Śrem ul. Chełmońskiego (310)",
+      "drogi": [
+        "310"
+      ],
+      "opoznienie_s": 278,
+      "dlugosc_m": 2154,
+      "od_kiedy": "2026-12-03T05:24:45Z",
+      "do_kiedy": "2026-12-03T06:30:15Z"
+    },
+    {
+      "opis": "Korek",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 2,
+      "od": "Szkolna",
+      "do": "Rondo Premiera Stanisława Mikołajczyka",
+      "drogi": [],
+      "opoznienie_s": 220,
+      "dlugosc_m": 1704,
+      "od_kiedy": "2026-12-03T05:50:15Z",
+      "do_kiedy": "2026-12-03T06:25:15Z"
+    },
+    {
+      "opis": "Korek",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 2,
+      "od": "Śrem ul. Gostyńska (434) (432)",
+      "do": "Śrem ul. Staszica (432)",
+      "drogi": [
+        "432"
+      ],
+      "opoznienie_s": 148,
+      "dlugosc_m": 918,
+      "od_kiedy": "2026-12-03T05:54:45Z",
+      "do_kiedy": "2026-12-03T06:23:15Z"
     },
     {
       "opis": "Powolny ruch drogowy",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 1,
-      "od": "Grabianowo (310)",
-      "do": "Manieczki ul. Działkowa (310)",
+      "od": "Zbrudzewo (434)",
+      "do": "Czmoń (434)",
       "drogi": [
-        "310"
+        "434"
       ],
-      "opoznienie_s": 196,
-      "dlugosc_m": 2679,
-      "od_kiedy": "2026-12-03T05:23:15Z",
-      "do_kiedy": "2026-12-03T05:54:15Z"
+      "opoznienie_s": 291,
+      "dlugosc_m": 5352,
+      "od_kiedy": "2026-12-03T04:41:15Z",
+      "do_kiedy": "2026-12-03T06:57:15Z"
     },
     {
       "opis": "Powolny ruch drogowy",
@@ -238,23 +256,41 @@
       "drogi": [
         "434"
       ],
-      "opoznienie_s": 175,
-      "dlugosc_m": 5163,
+      "opoznienie_s": 184,
+      "dlugosc_m": 5577,
       "od_kiedy": "2026-12-03T04:38:15Z",
-      "do_kiedy": "2026-12-03T05:53:15Z"
+      "do_kiedy": "2026-12-03T06:24:15Z"
     },
     {
       "opis": "Powolny ruch drogowy",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 1,
-      "od": "Pistacjowa / Polna",
-      "do": "Średzka",
-      "drogi": [],
-      "opoznienie_s": 127,
-      "dlugosc_m": 1869,
-      "od_kiedy": "2026-12-03T05:22:45Z",
-      "do_kiedy": "2026-12-03T05:53:15Z"
+      "od": "Konarskie (434)",
+      "do": "Czmoń (434)",
+      "drogi": [
+        "434"
+      ],
+      "opoznienie_s": 144,
+      "dlugosc_m": 3760,
+      "od_kiedy": "2026-12-03T05:58:15Z",
+      "do_kiedy": "2026-12-03T06:23:15Z"
+    },
+    {
+      "opis": "Powolny ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 1,
+      "od": "Mechlin (432)",
+      "do": "Śrem ul. Piłsudskiego (434) (432)",
+      "drogi": [
+        "432",
+        "434"
+      ],
+      "opoznienie_s": 140,
+      "dlugosc_m": 2200,
+      "od_kiedy": "2026-12-03T05:48:15Z",
+      "do_kiedy": "2026-12-03T06:23:15Z"
     }
   ]
 }
