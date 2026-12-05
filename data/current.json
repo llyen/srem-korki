@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-05T13:24:26+00:00",
-  "pobrano_lokalnie": "2026-12-05T14:24:26+01:00",
+  "pobrano_utc": "2026-12-05T13:34:17+00:00",
+  "pobrano_lokalnie": "2026-12-05T14:34:17+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 2424,
+    "zapytan": 2432,
     "budzet": 18500
   },
   "trasy": [
@@ -31,12 +31,12 @@
       "skad": "Czmoń (DW434)",
       "dokad": "Plac 20 Października",
       "uwaga": "",
-      "czas_s": 578,
+      "czas_s": 577,
       "czas_bez_ruchu_s": 556,
-      "opoznienie_s": 22,
+      "opoznienie_s": 21,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 10862,
-      "ratio": 1.04,
+      "ratio": 1.038,
       "poziom": "plynnie"
     },
     {
@@ -63,13 +63,13 @@
       "skad": "DW434 przy Drzonku (od Dolska i Gostynia)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "",
-      "czas_s": 340,
+      "czas_s": 485,
       "czas_bez_ruchu_s": 305,
-      "opoznienie_s": 35,
-      "opoznienie_wzgl_typowego_s": 0,
+      "opoznienie_s": 180,
+      "opoznienie_wzgl_typowego_s": 154,
       "dlugosc_m": 5524,
-      "ratio": 1.115,
-      "poziom": "plynnie"
+      "ratio": 1.59,
+      "poziom": "utrudnienia"
     },
     {
       "id": "od-leszna-most-bp",
@@ -111,12 +111,12 @@
       "skad": "rondo Mikołajczyka (przy BP)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "To trasa, którą prowadzony jest objazd zamkniętego kierunku na moście Kęszyckiego. Z 4,8 km przypada 3,9 km na samą obwodnicę i 0,8 km na ul. Gostyńską. Punkt pośredni na obwodnicy gwarantuje, że pomiar dotyczy objazdu, a nie przejazdu przez miasto.",
-      "czas_s": 1055,
+      "czas_s": 1011,
       "czas_bez_ruchu_s": 267,
-      "opoznienie_s": 788,
-      "opoznienie_wzgl_typowego_s": 780,
+      "opoznienie_s": 744,
+      "opoznienie_wzgl_typowego_s": 735,
       "dlugosc_m": 4853,
-      "ratio": 3.951,
+      "ratio": 3.787,
       "poziom": "korek"
     },
     {
