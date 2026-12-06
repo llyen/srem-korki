@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-06T08:24:26+00:00",
-  "pobrano_lokalnie": "2026-12-06T09:24:26+01:00",
+  "pobrano_utc": "2026-12-06T08:34:18+00:00",
+  "pobrano_lokalnie": "2026-12-06T09:34:18+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 2808,
+    "zapytan": 2816,
     "budzet": 18500
   },
   "trasy": [
@@ -31,12 +31,12 @@
       "skad": "Czmoń (DW434)",
       "dokad": "Plac 20 Października",
       "uwaga": "",
-      "czas_s": 561,
+      "czas_s": 562,
       "czas_bez_ruchu_s": 556,
-      "opoznienie_s": 5,
+      "opoznienie_s": 6,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 10862,
-      "ratio": 1.009,
+      "ratio": 1.011,
       "poziom": "plynnie"
     },
     {
