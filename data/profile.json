@@ -1,16 +1,16 @@
 {
   "min_probek": 3,
-  "pomiarow_lacznie": 50443,
+  "pomiarow_lacznie": 50451,
   "pomiarow_trasy_wycofane": 62,
   "pomiarow_trasy": {
-    "obwodnica-plac20": 6300,
-    "od-czmonia-plac20": 6295,
-    "od-srody-plac20": 6298,
-    "od-gostynia-staszica": 6298,
-    "od-leszna-most-bp": 6298,
-    "od-czempinia-rondo-ak": 6297,
-    "objazd-gostynska": 6300,
-    "wyjazd-plac20-czmon": 6295
+    "obwodnica-plac20": 6301,
+    "od-czmonia-plac20": 6296,
+    "od-srody-plac20": 6299,
+    "od-gostynia-staszica": 6299,
+    "od-leszna-most-bp": 6299,
+    "od-czempinia-rondo-ak": 6298,
+    "objazd-gostynska": 6301,
+    "wyjazd-plac20-czmon": 6296
   },
   "dni_pomiarowe": 98,
   "od": "2026-09-01",
@@ -351,7 +351,7 @@
       },
       "1-14": {
         "mediana_opoznienia_s": 45,
-        "probek": 78
+        "probek": 79
       },
       "1-15": {
         "mediana_opoznienia_s": 55,
@@ -737,7 +737,7 @@
       },
       "1-14": {
         "mediana_opoznienia_s": 43,
-        "probek": 78
+        "probek": 79
       },
       "1-15": {
         "mediana_opoznienia_s": 49,
@@ -1138,8 +1138,8 @@
         "probek": 42
       },
       "1-14": {
-        "mediana_opoznienia_s": 40,
-        "probek": 78
+        "mediana_opoznienia_s": 41,
+        "probek": 79
       },
       "1-15": {
         "mediana_opoznienia_s": 51,
@@ -1532,8 +1532,8 @@
         "probek": 42
       },
       "1-14": {
-        "mediana_opoznienia_s": 141,
-        "probek": 78
+        "mediana_opoznienia_s": 97,
+        "probek": 79
       },
       "1-15": {
         "mediana_opoznienia_s": 292,
@@ -1926,8 +1926,8 @@
         "probek": 42
       },
       "1-14": {
-        "mediana_opoznienia_s": 249,
-        "probek": 78
+        "mediana_opoznienia_s": 248,
+        "probek": 79
       },
       "1-15": {
         "mediana_opoznienia_s": 341,
@@ -2321,7 +2321,7 @@
       },
       "1-14": {
         "mediana_opoznienia_s": 108,
-        "probek": 78
+        "probek": 79
       },
       "1-15": {
         "mediana_opoznienia_s": 122,
@@ -2714,8 +2714,8 @@
         "probek": 42
       },
       "1-14": {
-        "mediana_opoznienia_s": 1079,
-        "probek": 78
+        "mediana_opoznienia_s": 1078,
+        "probek": 79
       },
       "1-15": {
         "mediana_opoznienia_s": 990,
@@ -3100,8 +3100,8 @@
         "probek": 42
       },
       "1-14": {
-        "mediana_opoznienia_s": 48,
-        "probek": 78
+        "mediana_opoznienia_s": 49,
+        "probek": 79
       },
       "1-15": {
         "mediana_opoznienia_s": 56,
