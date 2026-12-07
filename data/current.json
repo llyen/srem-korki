@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-07T15:24:18+00:00",
-  "pobrano_lokalnie": "2026-12-07T16:24:18+01:00",
+  "pobrano_utc": "2026-12-07T15:34:20+00:00",
+  "pobrano_lokalnie": "2026-12-07T16:34:20+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 3576,
+    "zapytan": 3584,
     "budzet": 18500
   },
   "trasy": [
@@ -15,12 +15,12 @@
       "skad": "rondo Mikołajczyka (przy BP)",
       "dokad": "Plac 20 Października",
       "uwaga": "Trasa prowadzi mostem Majora Stefana Chosłowskiego na północy miasta, a nie remontowanym mostem Kęszyckiego. Jest krótka (ok. 2,1 km), więc zator widać na niej wyraźniej niż na trasach dojazdowych, gdzie kilka minut postoju rozkłada się na 8 km.",
-      "czas_s": 226,
+      "czas_s": 225,
       "czas_bez_ruchu_s": 185,
-      "opoznienie_s": 41,
+      "opoznienie_s": 40,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 2115,
-      "ratio": 1.222,
+      "ratio": 1.216,
       "poziom": "umiarkowanie"
     },
     {
@@ -31,13 +31,13 @@
       "skad": "Czmoń (DW434)",
       "dokad": "Plac 20 Października",
       "uwaga": "",
-      "czas_s": 671,
-      "czas_bez_ruchu_s": 556,
-      "opoznienie_s": 115,
+      "czas_s": 673,
+      "czas_bez_ruchu_s": 595,
+      "opoznienie_s": 78,
       "opoznienie_wzgl_typowego_s": 0,
-      "dlugosc_m": 10862,
-      "ratio": 1.207,
-      "poziom": "umiarkowanie"
+      "dlugosc_m": 10738,
+      "ratio": 1.131,
+      "poziom": "plynnie"
     },
     {
       "id": "od-srody-plac20",
@@ -47,12 +47,12 @@
       "skad": "DW432 przy Lucinach (od Środy Wlkp.)",
       "dokad": "Plac 20 Października",
       "uwaga": "",
-      "czas_s": 492,
+      "czas_s": 490,
       "czas_bez_ruchu_s": 401,
-      "opoznienie_s": 91,
+      "opoznienie_s": 89,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 7127,
-      "ratio": 1.227,
+      "ratio": 1.222,
       "poziom": "umiarkowanie"
     },
     {
@@ -63,13 +63,13 @@
       "skad": "DW434 przy Drzonku (od Dolska i Gostynia)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "",
-      "czas_s": 779,
+      "czas_s": 525,
       "czas_bez_ruchu_s": 306,
-      "opoznienie_s": 473,
-      "opoznienie_wzgl_typowego_s": 424,
+      "opoznienie_s": 219,
+      "opoznienie_wzgl_typowego_s": 132,
       "dlugosc_m": 5524,
-      "ratio": 2.546,
-      "poziom": "korek"
+      "ratio": 1.716,
+      "poziom": "utrudnienia"
     },
     {
       "id": "od-leszna-most-bp",
@@ -79,12 +79,12 @@
       "skad": "DW432 przy Wyrzece (od Krzywinia)",
       "dokad": "rondo Mikołajczyka (przy BP)",
       "uwaga": "Most Kęszyckiego przepuszcza ruch wyłącznie w stronę Poznania, więc to jedyny kierunek, w którym da się nim jechać. Trasa przechodzi przez oba mosty: Kęszyckiego i Chosłowskiego. Punkt pośredni na wschodnim wylocie mostu Kęszyckiego gwarantuje, że pomiar dotyczy przejazdu przez remontowany most, a nie objazdu obwodnicą.",
-      "czas_s": 1010,
+      "czas_s": 1034,
       "czas_bez_ruchu_s": 701,
-      "opoznienie_s": 309,
-      "opoznienie_wzgl_typowego_s": 5,
+      "opoznienie_s": 333,
+      "opoznienie_wzgl_typowego_s": 104,
       "dlugosc_m": 10310,
-      "ratio": 1.441,
+      "ratio": 1.475,
       "poziom": "utrudnienia"
     },
     {
@@ -95,12 +95,12 @@
       "skad": "DW310 przy Manieczkach (od Czempinia)",
       "dokad": "rondo Armii Krajowej (przy jednostce)",
       "uwaga": "",
-      "czas_s": 701,
-      "czas_bez_ruchu_s": 558,
-      "opoznienie_s": 143,
+      "czas_s": 631,
+      "czas_bez_ruchu_s": 474,
+      "opoznienie_s": 157,
       "opoznienie_wzgl_typowego_s": 0,
-      "dlugosc_m": 7830,
-      "ratio": 1.256,
+      "dlugosc_m": 7368,
+      "ratio": 1.331,
       "poziom": "umiarkowanie"
     },
     {
@@ -111,12 +111,12 @@
       "skad": "rondo Mikołajczyka (przy BP)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "To trasa, którą prowadzony jest objazd zamkniętego kierunku na moście Kęszyckiego. Z 4,8 km przypada 3,9 km na samą obwodnicę i 0,8 km na ul. Gostyńską. Punkt pośredni na obwodnicy gwarantuje, że pomiar dotyczy objazdu, a nie przejazdu przez miasto.",
-      "czas_s": 1597,
-      "czas_bez_ruchu_s": 358,
-      "opoznienie_s": 1239,
-      "opoznienie_wzgl_typowego_s": 1158,
-      "dlugosc_m": 5532,
-      "ratio": 4.461,
+      "czas_s": 1329,
+      "czas_bez_ruchu_s": 268,
+      "opoznienie_s": 1061,
+      "opoznienie_wzgl_typowego_s": 989,
+      "dlugosc_m": 4853,
+      "ratio": 4.959,
       "poziom": "korek"
     },
     {
