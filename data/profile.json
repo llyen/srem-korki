@@ -1,16 +1,16 @@
 {
   "min_probek": 3,
-  "pomiarow_lacznie": 51179,
+  "pomiarow_lacznie": 51187,
   "pomiarow_trasy_wycofane": 62,
   "pomiarow_trasy": {
-    "obwodnica-plac20": 6392,
-    "od-czmonia-plac20": 6387,
-    "od-srody-plac20": 6390,
-    "od-gostynia-staszica": 6390,
-    "od-leszna-most-bp": 6390,
-    "od-czempinia-rondo-ak": 6389,
-    "objazd-gostynska": 6392,
-    "wyjazd-plac20-czmon": 6387
+    "obwodnica-plac20": 6393,
+    "od-czmonia-plac20": 6388,
+    "od-srody-plac20": 6391,
+    "od-gostynia-staszica": 6391,
+    "od-leszna-most-bp": 6391,
+    "od-czempinia-rondo-ak": 6390,
+    "objazd-gostynska": 6393,
+    "wyjazd-plac20-czmon": 6388
   },
   "dni_pomiarowe": 99,
   "od": "2026-09-01",
@@ -407,7 +407,7 @@
       },
       "2-19": {
         "mediana_opoznienia_s": 11,
-        "probek": 39
+        "probek": 40
       }
     },
     "od-czmonia-plac20": {
@@ -801,7 +801,7 @@
       },
       "2-19": {
         "mediana_opoznienia_s": 26,
-        "probek": 39
+        "probek": 40
       }
     },
     "od-srody-plac20": {
@@ -1195,7 +1195,7 @@
       },
       "2-19": {
         "mediana_opoznienia_s": 20,
-        "probek": 39
+        "probek": 40
       }
     },
     "od-gostynia-staszica": {
@@ -1589,7 +1589,7 @@
       },
       "2-19": {
         "mediana_opoznienia_s": 27,
-        "probek": 39
+        "probek": 40
       }
     },
     "od-leszna-most-bp": {
@@ -1983,7 +1983,7 @@
       },
       "2-19": {
         "mediana_opoznienia_s": 97,
-        "probek": 39
+        "probek": 40
       }
     },
     "od-czempinia-rondo-ak": {
@@ -2377,7 +2377,7 @@
       },
       "2-19": {
         "mediana_opoznienia_s": 51,
-        "probek": 39
+        "probek": 40
       }
     },
     "objazd-gostynska": {
@@ -2771,7 +2771,7 @@
       },
       "2-19": {
         "mediana_opoznienia_s": 34,
-        "probek": 39
+        "probek": 40
       }
     },
     "wyjazd-plac20-czmon": {
@@ -3165,7 +3165,7 @@
       },
       "2-19": {
         "mediana_opoznienia_s": 23,
-        "probek": 39
+        "probek": 40
       }
     }
   }
