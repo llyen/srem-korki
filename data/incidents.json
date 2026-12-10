@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-12-10T11:12:22+00:00",
-  "pobrano_lokalnie": "2026-12-10T12:12:22+01:00",
+  "pobrano_utc": "2026-12-10T11:52:19+00:00",
+  "pobrano_lokalnie": "2026-12-10T12:52:19+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
   "zdarzen_w_prostokacie": 6,
-  "zdarzen_przy_trasach": 4,
+  "zdarzen_przy_trasach": 5,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 237,
+    "zapytan": 238,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -44,29 +44,42 @@
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 3,
-      "od": "Stanisława Wojciechowskiego",
-      "do": "Kawcze",
-      "drogi": [],
-      "opoznienie_s": 562,
-      "dlugosc_m": 609,
-      "od_kiedy": "2026-12-10T10:55:15Z",
-      "do_kiedy": "2026-12-10T11:47:15Z"
-    },
-    {
-      "opis": "Powolny ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 1,
       "od": "Śrem ul. Piłsudskiego (434) (432)",
       "do": "Śrem ul. Gostyńska (434) (432)",
       "drogi": [
         "432",
         "434"
       ],
-      "opoznienie_s": 219,
+      "opoznienie_s": 618,
       "dlugosc_m": 2765,
-      "od_kiedy": "2026-12-10T10:55:15Z",
-      "do_kiedy": "2026-12-10T11:35:15Z"
+      "od_kiedy": "2026-12-10T11:21:45Z",
+      "do_kiedy": "2026-12-10T12:23:15Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Bnińska",
+      "do": "Stokrotkowa",
+      "drogi": [],
+      "opoznienie_s": 320,
+      "dlugosc_m": 131,
+      "od_kiedy": "2026-12-10T11:23:15Z",
+      "do_kiedy": "2026-12-10T12:11:15Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Stanisława Wojciechowskiego",
+      "do": "Kawcze",
+      "drogi": [],
+      "opoznienie_s": 124,
+      "dlugosc_m": 142,
+      "od_kiedy": "2026-12-10T11:42:45Z",
+      "do_kiedy": "2026-12-10T12:11:15Z"
     }
   ]
 }
