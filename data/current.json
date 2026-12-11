@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-11T10:32:18+00:00",
-  "pobrano_lokalnie": "2026-12-11T11:32:18+01:00",
+  "pobrano_utc": "2026-12-11T10:52:18+00:00",
+  "pobrano_lokalnie": "2026-12-11T11:52:18+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 5512,
+    "zapytan": 5520,
     "budzet": 18500
   },
   "trasy": [
@@ -63,12 +63,12 @@
       "skad": "DW434 przy Drzonku (od Dolska i Gostynia)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "",
-      "czas_s": 381,
+      "czas_s": 384,
       "czas_bez_ruchu_s": 306,
-      "opoznienie_s": 75,
+      "opoznienie_s": 78,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 5524,
-      "ratio": 1.245,
+      "ratio": 1.255,
       "poziom": "umiarkowanie"
     },
     {
@@ -79,12 +79,12 @@
       "skad": "DW432 przy Wyrzece (od Krzywinia)",
       "dokad": "rondo Mikołajczyka (przy BP)",
       "uwaga": "Most Kęszyckiego przepuszcza ruch wyłącznie w stronę Poznania, więc to jedyny kierunek, w którym da się nim jechać. Trasa przechodzi przez oba mosty: Kęszyckiego i Chosłowskiego. Punkt pośredni na wschodnim wylocie mostu Kęszyckiego gwarantuje, że pomiar dotyczy przejazdu przez remontowany most, a nie objazdu obwodnicą.",
-      "czas_s": 838,
+      "czas_s": 839,
       "czas_bez_ruchu_s": 619,
-      "opoznienie_s": 219,
+      "opoznienie_s": 220,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 9670,
-      "ratio": 1.354,
+      "ratio": 1.355,
       "poziom": "umiarkowanie"
     },
     {
@@ -111,12 +111,12 @@
       "skad": "rondo Mikołajczyka (przy BP)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "To trasa, którą prowadzony jest objazd zamkniętego kierunku na moście Kęszyckiego. Z 4,8 km przypada 3,9 km na samą obwodnicę i 0,8 km na ul. Gostyńską. Punkt pośredni na obwodnicy gwarantuje, że pomiar dotyczy objazdu, a nie przejazdu przez miasto.",
-      "czas_s": 995,
+      "czas_s": 696,
       "czas_bez_ruchu_s": 268,
-      "opoznienie_s": 727,
-      "opoznienie_wzgl_typowego_s": 691,
+      "opoznienie_s": 428,
+      "opoznienie_wzgl_typowego_s": 364,
       "dlugosc_m": 4853,
-      "ratio": 3.713,
+      "ratio": 2.597,
       "poziom": "korek"
     },
     {
@@ -127,12 +127,12 @@
       "skad": "Plac 20 Października",
       "dokad": "Czmoń (DW434)",
       "uwaga": "",
-      "czas_s": 610,
+      "czas_s": 608,
       "czas_bez_ruchu_s": 561,
-      "opoznienie_s": 49,
+      "opoznienie_s": 47,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 10898,
-      "ratio": 1.087,
+      "ratio": 1.084,
       "poziom": "plynnie"
     }
   ],
