@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-12T16:34:19+00:00",
-  "pobrano_lokalnie": "2026-12-12T17:34:19+01:00",
+  "pobrano_utc": "2026-12-12T16:44:16+00:00",
+  "pobrano_lokalnie": "2026-12-12T17:44:16+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 6272,
+    "zapytan": 6280,
     "budzet": 18500
   },
   "trasy": [
@@ -31,12 +31,12 @@
       "skad": "Czmoń (DW434)",
       "dokad": "Plac 20 Października",
       "uwaga": "",
-      "czas_s": 613,
+      "czas_s": 614,
       "czas_bez_ruchu_s": 556,
-      "opoznienie_s": 57,
+      "opoznienie_s": 58,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 10862,
-      "ratio": 1.103,
+      "ratio": 1.104,
       "poziom": "plynnie"
     },
     {
@@ -48,11 +48,11 @@
       "dokad": "Plac 20 Października",
       "uwaga": "",
       "czas_s": 441,
-      "czas_bez_ruchu_s": 400,
-      "opoznienie_s": 41,
+      "czas_bez_ruchu_s": 401,
+      "opoznienie_s": 40,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 7127,
-      "ratio": 1.103,
+      "ratio": 1.1,
       "poziom": "plynnie"
     },
     {
@@ -79,12 +79,12 @@
       "skad": "DW432 przy Wyrzece (od Krzywinia)",
       "dokad": "rondo Mikołajczyka (przy BP)",
       "uwaga": "Most Kęszyckiego przepuszcza ruch wyłącznie w stronę Poznania, więc to jedyny kierunek, w którym da się nim jechać. Trasa przechodzi przez oba mosty: Kęszyckiego i Chosłowskiego. Punkt pośredni na wschodnim wylocie mostu Kęszyckiego gwarantuje, że pomiar dotyczy przejazdu przez remontowany most, a nie objazdu obwodnicą.",
-      "czas_s": 783,
+      "czas_s": 780,
       "czas_bez_ruchu_s": 619,
-      "opoznienie_s": 164,
+      "opoznienie_s": 161,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 9670,
-      "ratio": 1.265,
+      "ratio": 1.26,
       "poziom": "umiarkowanie"
     },
     {
