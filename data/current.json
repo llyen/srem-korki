@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-12T15:54:24+00:00",
-  "pobrano_lokalnie": "2026-12-12T16:54:24+01:00",
+  "pobrano_utc": "2026-12-12T16:04:17+00:00",
+  "pobrano_lokalnie": "2026-12-12T17:04:17+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 6240,
+    "zapytan": 6248,
     "budzet": 18500
   },
   "trasy": [
@@ -63,13 +63,13 @@
       "skad": "DW434 przy Drzonku (od Dolska i Gostynia)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "",
-      "czas_s": 347,
+      "czas_s": 363,
       "czas_bez_ruchu_s": 306,
-      "opoznienie_s": 41,
+      "opoznienie_s": 57,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 5524,
-      "ratio": 1.134,
-      "poziom": "plynnie"
+      "ratio": 1.186,
+      "poziom": "umiarkowanie"
     },
     {
       "id": "od-leszna-most-bp",
@@ -79,12 +79,12 @@
       "skad": "DW432 przy Wyrzece (od Krzywinia)",
       "dokad": "rondo Mikołajczyka (przy BP)",
       "uwaga": "Most Kęszyckiego przepuszcza ruch wyłącznie w stronę Poznania, więc to jedyny kierunek, w którym da się nim jechać. Trasa przechodzi przez oba mosty: Kęszyckiego i Chosłowskiego. Punkt pośredni na wschodnim wylocie mostu Kęszyckiego gwarantuje, że pomiar dotyczy przejazdu przez remontowany most, a nie objazdu obwodnicą.",
-      "czas_s": 763,
+      "czas_s": 789,
       "czas_bez_ruchu_s": 619,
-      "opoznienie_s": 144,
+      "opoznienie_s": 170,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 9670,
-      "ratio": 1.233,
+      "ratio": 1.275,
       "poziom": "umiarkowanie"
     },
     {
@@ -127,12 +127,12 @@
       "skad": "Plac 20 Października",
       "dokad": "Czmoń (DW434)",
       "uwaga": "",
-      "czas_s": 594,
+      "czas_s": 621,
       "czas_bez_ruchu_s": 561,
-      "opoznienie_s": 33,
+      "opoznienie_s": 60,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 10898,
-      "ratio": 1.059,
+      "ratio": 1.107,
       "poziom": "plynnie"
     }
   ],
