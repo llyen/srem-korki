@@ -1,6 +1,6 @@
 {
-  "pobrano_utc": "2026-12-13T05:04:19+00:00",
-  "pobrano_lokalnie": "2026-12-13T06:04:19+01:00",
+  "pobrano_utc": "2026-12-13T05:34:22+00:00",
+  "pobrano_lokalnie": "2026-12-13T06:34:22+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
@@ -8,7 +8,7 @@
   "zdarzen_przy_trasach": 7,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 301,
+    "zapytan": 302,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -30,12 +30,12 @@
       "kategoria": 8,
       "kategoria_nazwa": "zamkniecie",
       "waga": 4,
-      "od": "Aleja Solidarności / Korczaka",
-      "do": "Śrem",
+      "od": "Śrem",
+      "do": "Aleja Solidarności",
       "drogi": [],
       "opoznienie_s": null,
-      "dlugosc_m": 50,
-      "od_kiedy": "2026-12-12T22:48:45Z",
+      "dlugosc_m": 39,
+      "od_kiedy": "2026-12-13T03:45:15Z",
       "do_kiedy": ""
     },
     {
@@ -43,12 +43,12 @@
       "kategoria": 8,
       "kategoria_nazwa": "zamkniecie",
       "waga": 4,
-      "od": "Śrem",
-      "do": "Aleja Solidarności",
+      "od": "Aleja Solidarności / Korczaka",
+      "do": "Śrem",
       "drogi": [],
       "opoznienie_s": null,
-      "dlugosc_m": 39,
-      "od_kiedy": "2026-12-13T03:45:15Z",
+      "dlugosc_m": 50,
+      "od_kiedy": "2026-12-12T22:48:45Z",
       "do_kiedy": ""
     },
     {
