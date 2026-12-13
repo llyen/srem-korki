@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-13T05:14:17+00:00",
-  "pobrano_lokalnie": "2026-12-13T06:14:17+01:00",
+  "pobrano_utc": "2026-12-13T05:24:16+00:00",
+  "pobrano_lokalnie": "2026-12-13T06:24:16+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 6352,
+    "zapytan": 6360,
     "budzet": 18500
   },
   "trasy": [
@@ -47,12 +47,12 @@
       "skad": "DW432 przy Lucinach (od Środy Wlkp.)",
       "dokad": "Plac 20 Października",
       "uwaga": "",
-      "czas_s": 417,
+      "czas_s": 416,
       "czas_bez_ruchu_s": 401,
-      "opoznienie_s": 16,
+      "opoznienie_s": 15,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 7127,
-      "ratio": 1.04,
+      "ratio": 1.037,
       "poziom": "plynnie"
     },
     {
@@ -63,12 +63,12 @@
       "skad": "DW434 przy Drzonku (od Dolska i Gostynia)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "",
-      "czas_s": 318,
+      "czas_s": 319,
       "czas_bez_ruchu_s": 306,
-      "opoznienie_s": 12,
+      "opoznienie_s": 13,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 5524,
-      "ratio": 1.039,
+      "ratio": 1.042,
       "poziom": "plynnie"
     },
     {
@@ -79,12 +79,12 @@
       "skad": "DW432 przy Wyrzece (od Krzywinia)",
       "dokad": "rondo Mikołajczyka (przy BP)",
       "uwaga": "Most Kęszyckiego przepuszcza ruch wyłącznie w stronę Poznania, więc to jedyny kierunek, w którym da się nim jechać. Trasa przechodzi przez oba mosty: Kęszyckiego i Chosłowskiego. Punkt pośredni na wschodnim wylocie mostu Kęszyckiego gwarantuje, że pomiar dotyczy przejazdu przez remontowany most, a nie objazdu obwodnicą.",
-      "czas_s": 647,
+      "czas_s": 649,
       "czas_bez_ruchu_s": 619,
-      "opoznienie_s": 28,
+      "opoznienie_s": 30,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 9670,
-      "ratio": 1.045,
+      "ratio": 1.048,
       "poziom": "plynnie"
     },
     {
