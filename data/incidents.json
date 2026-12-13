@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-12-12T18:32:22+00:00",
-  "pobrano_lokalnie": "2026-12-12T19:32:22+01:00",
+  "pobrano_utc": "2026-12-13T05:04:19+00:00",
+  "pobrano_lokalnie": "2026-12-13T06:04:19+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 6,
-  "zdarzen_przy_trasach": 5,
+  "zdarzen_w_prostokacie": 9,
+  "zdarzen_przy_trasach": 7,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 300,
+    "zapytan": 301,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -30,13 +30,40 @@
       "kategoria": 8,
       "kategoria_nazwa": "zamkniecie",
       "waga": 4,
-      "od": "Generała Władysława Sikorskiego",
+      "od": "Aleja Solidarności / Korczaka",
       "do": "Śrem",
       "drogi": [],
       "opoznienie_s": null,
-      "dlugosc_m": 180,
-      "od_kiedy": "2026-12-12T15:25:15Z",
+      "dlugosc_m": 50,
+      "od_kiedy": "2026-12-12T22:48:45Z",
       "do_kiedy": ""
+    },
+    {
+      "opis": "Zamknięto",
+      "kategoria": 8,
+      "kategoria_nazwa": "zamkniecie",
+      "waga": 4,
+      "od": "Śrem",
+      "do": "Aleja Solidarności",
+      "drogi": [],
+      "opoznienie_s": null,
+      "dlugosc_m": 39,
+      "od_kiedy": "2026-12-13T03:45:15Z",
+      "do_kiedy": ""
+    },
+    {
+      "opis": "Zamknięto",
+      "kategoria": 8,
+      "kategoria_nazwa": "zamkniecie",
+      "waga": 4,
+      "od": "Śrem",
+      "do": "Generała Władysława Sikorskiego",
+      "drogi": [],
+      "opoznienie_s": null,
+      "dlugosc_m": 72,
+      "od_kiedy": "2026-12-13T04:02:45Z",
+      "do_kiedy": "",
+      "obie_strony": true
     },
     {
       "opis": "Zamknięto",
