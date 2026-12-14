@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-14T08:34:24+00:00",
-  "pobrano_lokalnie": "2026-12-14T09:34:24+01:00",
+  "pobrano_utc": "2026-12-14T08:44:21+00:00",
+  "pobrano_lokalnie": "2026-12-14T09:44:21+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 7040,
+    "zapytan": 7048,
     "budzet": 18500
   },
   "trasy": [
@@ -79,12 +79,12 @@
       "skad": "DW432 przy Wyrzece (od Krzywinia)",
       "dokad": "rondo Mikołajczyka (przy BP)",
       "uwaga": "Most Kęszyckiego przepuszcza ruch wyłącznie w stronę Poznania, więc to jedyny kierunek, w którym da się nim jechać. Trasa przechodzi przez oba mosty: Kęszyckiego i Chosłowskiego. Punkt pośredni na wschodnim wylocie mostu Kęszyckiego gwarantuje, że pomiar dotyczy przejazdu przez remontowany most, a nie objazdu obwodnicą.",
-      "czas_s": 1003,
-      "czas_bez_ruchu_s": 701,
-      "opoznienie_s": 302,
-      "opoznienie_wzgl_typowego_s": 3,
-      "dlugosc_m": 10310,
-      "ratio": 1.431,
+      "czas_s": 1008,
+      "czas_bez_ruchu_s": 619,
+      "opoznienie_s": 389,
+      "opoznienie_wzgl_typowego_s": 120,
+      "dlugosc_m": 9670,
+      "ratio": 1.628,
       "poziom": "utrudnienia"
     },
     {
@@ -111,12 +111,12 @@
       "skad": "rondo Mikołajczyka (przy BP)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "To trasa, którą prowadzony jest objazd zamkniętego kierunku na moście Kęszyckiego. Z 4,8 km przypada 3,9 km na samą obwodnicę i 0,8 km na ul. Gostyńską. Punkt pośredni na obwodnicy gwarantuje, że pomiar dotyczy objazdu, a nie przejazdu przez miasto.",
-      "czas_s": 1252,
+      "czas_s": 1033,
       "czas_bez_ruchu_s": 268,
-      "opoznienie_s": 984,
-      "opoznienie_wzgl_typowego_s": 924,
+      "opoznienie_s": 765,
+      "opoznienie_wzgl_typowego_s": 706,
       "dlugosc_m": 4853,
-      "ratio": 4.672,
+      "ratio": 3.854,
       "poziom": "korek"
     },
     {
@@ -127,12 +127,12 @@
       "skad": "Plac 20 Października",
       "dokad": "Czmoń (DW434)",
       "uwaga": "",
-      "czas_s": 758,
+      "czas_s": 763,
       "czas_bez_ruchu_s": 608,
-      "opoznienie_s": 150,
-      "opoznienie_wzgl_typowego_s": 0,
+      "opoznienie_s": 155,
+      "opoznienie_wzgl_typowego_s": 4,
       "dlugosc_m": 10746,
-      "ratio": 1.247,
+      "ratio": 1.255,
       "poziom": "umiarkowanie"
     }
   ],
