@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-12-14T08:34:27+00:00",
-  "pobrano_lokalnie": "2026-12-14T09:34:27+01:00",
+  "pobrano_utc": "2026-12-14T09:12:21+00:00",
+  "pobrano_lokalnie": "2026-12-14T10:12:21+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 13,
-  "zdarzen_przy_trasach": 11,
+  "zdarzen_w_prostokacie": 9,
+  "zdarzen_przy_trasach": 7,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 333,
+    "zapytan": 334,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -17,11 +17,11 @@
       "kategoria": 8,
       "kategoria_nazwa": "zamkniecie",
       "waga": 4,
-      "od": "Poznańska / Księdza Jana Kajetańczyka",
+      "od": "Szkolna",
       "do": "Rondo Powstańców Wielkopolskich",
       "drogi": [],
       "opoznienie_s": null,
-      "dlugosc_m": 758,
+      "dlugosc_m": 557,
       "od_kiedy": "2026-07-29T17:40:00Z",
       "do_kiedy": ""
     },
@@ -58,70 +58,16 @@
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 3,
-      "od": "Mechlin (432)",
+      "od": "Śrem ul. Piłsudskiego (434) (432)",
       "do": "Śrem ul. Gostyńska (434) (432)",
       "drogi": [
         "432",
         "434"
       ],
-      "opoznienie_s": 924,
-      "dlugosc_m": 3639,
+      "opoznienie_s": 477,
+      "dlugosc_m": 2395,
       "od_kiedy": "2026-12-14T05:30:45Z",
-      "do_kiedy": "2026-12-14T09:25:15Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Zbrudzewo (434)",
-      "do": "Śrem ul. Piłsudskiego (432) (434)",
-      "drogi": [
-        "434"
-      ],
-      "opoznienie_s": 592,
-      "dlugosc_m": 586,
-      "od_kiedy": "2026-12-14T07:59:15Z",
-      "do_kiedy": "2026-12-14T09:05:15Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Józefa Piłsudskiego",
-      "do": "Rondo Premiera Stanisława Mikołajczyka",
-      "drogi": [],
-      "opoznienie_s": 283,
-      "dlugosc_m": 363,
-      "od_kiedy": "2026-12-14T08:28:45Z",
-      "do_kiedy": "2026-12-14T09:02:15Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Stanisława Wojciechowskiego",
-      "do": "Kawcze",
-      "drogi": [],
-      "opoznienie_s": 163,
-      "dlugosc_m": 301,
-      "od_kiedy": "2026-12-14T08:29:45Z",
-      "do_kiedy": "2026-12-14T08:53:15Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Stanisława Staszica",
-      "do": "Śrem",
-      "drogi": [],
-      "opoznienie_s": 63,
-      "dlugosc_m": 26,
-      "od_kiedy": "2026-12-14T08:18:45Z",
-      "do_kiedy": "2026-12-14T08:53:15Z"
+      "do_kiedy": "2026-12-14T09:33:15Z"
     },
     {
       "opis": "Roboty drogowe",
