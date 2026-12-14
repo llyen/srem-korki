@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-12-14T15:34:23+00:00",
-  "pobrano_lokalnie": "2026-12-14T16:34:23+01:00",
+  "pobrano_utc": "2026-12-14T16:04:22+00:00",
+  "pobrano_lokalnie": "2026-12-14T17:04:22+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 13,
-  "zdarzen_przy_trasach": 12,
+  "zdarzen_w_prostokacie": 12,
+  "zdarzen_przy_trasach": 10,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 345,
+    "zapytan": 346,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -34,7 +34,7 @@
       "do": "Śrem",
       "drogi": [],
       "opoznienie_s": null,
-      "dlugosc_m": 161,
+      "dlugosc_m": 252,
       "od_kiedy": "2026-12-14T14:00:47Z",
       "do_kiedy": ""
     },
@@ -43,12 +43,12 @@
       "kategoria": 8,
       "kategoria_nazwa": "zamkniecie",
       "waga": 4,
-      "od": "Józefa Piłsudskiego",
-      "do": "Księdza Jerzego Popiełuszki",
+      "od": "Księdza Jerzego Popiełuszki",
+      "do": "Józefa Piłsudskiego",
       "drogi": [],
       "opoznienie_s": null,
       "dlugosc_m": 79,
-      "od_kiedy": "2026-07-31T08:11:30Z",
+      "od_kiedy": "2026-07-30T18:09:30Z",
       "do_kiedy": "",
       "obie_strony": true
     },
@@ -62,86 +62,56 @@
       "drogi": [
         "434"
       ],
-      "opoznienie_s": 1248,
-      "dlugosc_m": 1611,
+      "opoznienie_s": 231,
+      "dlugosc_m": 601,
       "od_kiedy": "2026-12-14T12:01:46Z",
-      "do_kiedy": "2026-12-14T16:36:45Z"
+      "do_kiedy": "2026-12-14T16:22:45Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 3,
-      "od": "Śrem ul. Bora-Komorowskiego (432)",
-      "do": "Śrem ul. Grunwaldzka (310) (432)",
-      "drogi": [
-        "432"
-      ],
-      "opoznienie_s": 455,
-      "dlugosc_m": 542,
-      "od_kiedy": "2026-12-14T15:07:46Z",
-      "do_kiedy": "2026-12-14T15:52:45Z"
-    },
-    {
-      "opis": "Korek",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 2,
-      "od": "Śrem ul. Piłsudskiego (432) (434)",
-      "do": "Grzymisław (436) (434)",
-      "drogi": [
-        "432",
-        "434"
-      ],
-      "opoznienie_s": 435,
-      "dlugosc_m": 3839,
-      "od_kiedy": "2026-12-14T14:14:46Z",
-      "do_kiedy": "2026-12-14T15:54:45Z"
-    },
-    {
-      "opis": "Korek",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 2,
-      "od": "Śrem ul. Staszica (432)",
-      "do": "Śrem ul. Gostyńska (434) (432)",
-      "drogi": [
-        "432"
-      ],
-      "opoznienie_s": 176,
-      "dlugosc_m": 903,
-      "od_kiedy": "2026-12-14T14:50:45Z",
-      "do_kiedy": "2026-12-14T15:52:45Z"
-    },
-    {
-      "opis": "Korek",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 2,
       "od": "Śrem ul. Gostyńska (434) (432)",
       "do": "Śrem ul. Gostyńska (432)",
       "drogi": [
         "432"
       ],
-      "opoznienie_s": 175,
-      "dlugosc_m": 800,
-      "od_kiedy": "2026-12-14T14:57:15Z",
-      "do_kiedy": "2026-12-14T15:52:45Z"
+      "opoznienie_s": 198,
+      "dlugosc_m": 779,
+      "od_kiedy": "2026-12-14T15:54:45Z",
+      "do_kiedy": "2026-12-14T16:22:45Z"
     },
     {
       "opis": "Korek",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 2,
-      "od": "Śrem ul. 1 Maja (432)",
+      "od": "Śrem ul. Piłsudskiego (434) (432)",
+      "do": "Śrem ul. Gostyńska (434) (432)",
+      "drogi": [
+        "432",
+        "434"
+      ],
+      "opoznienie_s": 320,
+      "dlugosc_m": 2727,
+      "od_kiedy": "2026-12-14T14:14:46Z",
+      "do_kiedy": "2026-12-14T16:26:45Z"
+    },
+    {
+      "opis": "Powolny ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 1,
+      "od": "Śrem ul. Staszica (432)",
       "do": "Śrem ul. Bora-Komorowskiego (432)",
       "drogi": [
         "432"
       ],
-      "opoznienie_s": 165,
-      "dlugosc_m": 749,
-      "od_kiedy": "2026-12-14T13:43:15Z",
-      "do_kiedy": "2026-12-14T15:52:45Z"
+      "opoznienie_s": 151,
+      "dlugosc_m": 1049,
+      "od_kiedy": "2026-12-14T15:54:45Z",
+      "do_kiedy": "2026-12-14T16:22:45Z"
     },
     {
       "opis": "Roboty drogowe",
