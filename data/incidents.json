@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-12-14T15:04:22+00:00",
-  "pobrano_lokalnie": "2026-12-14T16:04:22+01:00",
+  "pobrano_utc": "2026-12-14T15:34:23+00:00",
+  "pobrano_lokalnie": "2026-12-14T16:34:23+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 17,
-  "zdarzen_przy_trasach": 15,
+  "zdarzen_w_prostokacie": 13,
+  "zdarzen_przy_trasach": 12,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 344,
+    "zapytan": 345,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -62,97 +62,56 @@
       "drogi": [
         "434"
       ],
-      "opoznienie_s": 1282,
-      "dlugosc_m": 2291,
+      "opoznienie_s": 1248,
+      "dlugosc_m": 1611,
       "od_kiedy": "2026-12-14T12:01:46Z",
-      "do_kiedy": "2026-12-14T16:05:45Z"
+      "do_kiedy": "2026-12-14T16:36:45Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 3,
+      "od": "Śrem ul. Bora-Komorowskiego (432)",
+      "do": "Śrem ul. Grunwaldzka (310) (432)",
+      "drogi": [
+        "432"
+      ],
+      "opoznienie_s": 455,
+      "dlugosc_m": 542,
+      "od_kiedy": "2026-12-14T15:07:46Z",
+      "do_kiedy": "2026-12-14T15:52:45Z"
+    },
+    {
+      "opis": "Korek",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 2,
+      "od": "Śrem ul. Piłsudskiego (432) (434)",
+      "do": "Grzymisław (436) (434)",
+      "drogi": [
+        "432",
+        "434"
+      ],
+      "opoznienie_s": 435,
+      "dlugosc_m": 3839,
+      "od_kiedy": "2026-12-14T14:14:46Z",
+      "do_kiedy": "2026-12-14T15:54:45Z"
+    },
+    {
+      "opis": "Korek",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 2,
       "od": "Śrem ul. Staszica (432)",
       "do": "Śrem ul. Gostyńska (434) (432)",
       "drogi": [
         "432"
       ],
-      "opoznienie_s": 334,
-      "dlugosc_m": 1236,
+      "opoznienie_s": 176,
+      "dlugosc_m": 903,
       "od_kiedy": "2026-12-14T14:50:45Z",
-      "do_kiedy": "2026-12-14T15:30:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Gostyńska (Powstańców Wielkopolskich)",
-      "do": "Kilińskiego (Powstańców Wielkopolskich)",
-      "drogi": [
-        "432"
-      ],
-      "opoznienie_s": 295,
-      "dlugosc_m": 854,
-      "od_kiedy": "2026-12-14T14:44:45Z",
-      "do_kiedy": "2026-12-14T15:28:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Śrem ul. Kilińskiego (432) (310)",
-      "do": "Śrem ul. Grottgera (310)",
-      "drogi": [],
-      "opoznienie_s": 193,
-      "dlugosc_m": 428,
-      "od_kiedy": "2026-12-14T14:59:46Z",
-      "do_kiedy": "2026-12-14T15:22:45Z",
-      "obie_strony": true
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Stanisława Wojciechowskiego",
-      "do": "Kawcze",
-      "drogi": [],
-      "opoznienie_s": 191,
-      "dlugosc_m": 301,
-      "od_kiedy": "2026-12-14T14:42:45Z",
-      "do_kiedy": "2026-12-14T15:22:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Powstańców Wielkopolskich (Gostyńska)",
-      "do": "Staszica (Gostyńska)",
-      "drogi": [
-        "432"
-      ],
-      "opoznienie_s": 160,
-      "dlugosc_m": 525,
-      "od_kiedy": "2026-12-14T15:00:45Z",
-      "do_kiedy": "2026-12-14T15:22:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Śrem ul. 1 Maja (432)",
-      "do": "Śrem ul. Bora-Komorowskiego (432)",
-      "drogi": [
-        "432"
-      ],
-      "opoznienie_s": 155,
-      "dlugosc_m": 435,
-      "od_kiedy": "2026-12-14T13:43:15Z",
-      "do_kiedy": "2026-12-14T15:23:45Z"
+      "do_kiedy": "2026-12-14T15:52:45Z"
     },
     {
       "opis": "Korek",
@@ -160,30 +119,29 @@
       "kategoria_nazwa": "korek",
       "waga": 2,
       "od": "Śrem ul. Gostyńska (434) (432)",
-      "do": "Śrem ul. Staszica (432)",
+      "do": "Śrem ul. Gostyńska (432)",
       "drogi": [
         "432"
       ],
-      "opoznienie_s": 187,
-      "dlugosc_m": 984,
+      "opoznienie_s": 175,
+      "dlugosc_m": 800,
       "od_kiedy": "2026-12-14T14:57:15Z",
-      "do_kiedy": "2026-12-14T15:22:45Z"
+      "do_kiedy": "2026-12-14T15:52:45Z"
     },
     {
-      "opis": "Powolny ruch drogowy",
+      "opis": "Korek",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
-      "waga": 1,
-      "od": "Śrem ul. Piłsudskiego (434) (432)",
-      "do": "Śrem ul. Gostyńska (434) (432)",
+      "waga": 2,
+      "od": "Śrem ul. 1 Maja (432)",
+      "do": "Śrem ul. Bora-Komorowskiego (432)",
       "drogi": [
-        "432",
-        "434"
+        "432"
       ],
-      "opoznienie_s": 244,
-      "dlugosc_m": 3400,
-      "od_kiedy": "2026-12-14T14:14:46Z",
-      "do_kiedy": "2026-12-14T15:22:45Z"
+      "opoznienie_s": 165,
+      "dlugosc_m": 749,
+      "od_kiedy": "2026-12-14T13:43:15Z",
+      "do_kiedy": "2026-12-14T15:52:45Z"
     },
     {
       "opis": "Roboty drogowe",
