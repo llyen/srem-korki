@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-12-14T14:34:29+00:00",
-  "pobrano_lokalnie": "2026-12-14T15:34:29+01:00",
+  "pobrano_utc": "2026-12-14T15:04:22+00:00",
+  "pobrano_lokalnie": "2026-12-14T16:04:22+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 18,
-  "zdarzen_przy_trasach": 16,
+  "zdarzen_w_prostokacie": 17,
+  "zdarzen_przy_trasach": 15,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 343,
+    "zapytan": 344,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -34,7 +34,7 @@
       "do": "Śrem",
       "drogi": [],
       "opoznienie_s": null,
-      "dlugosc_m": 108,
+      "dlugosc_m": 161,
       "od_kiedy": "2026-12-14T14:00:47Z",
       "do_kiedy": ""
     },
@@ -43,12 +43,12 @@
       "kategoria": 8,
       "kategoria_nazwa": "zamkniecie",
       "waga": 4,
-      "od": "Księdza Jerzego Popiełuszki",
-      "do": "Józefa Piłsudskiego",
+      "od": "Józefa Piłsudskiego",
+      "do": "Księdza Jerzego Popiełuszki",
       "drogi": [],
       "opoznienie_s": null,
       "dlugosc_m": 79,
-      "od_kiedy": "2026-07-30T18:09:30Z",
+      "od_kiedy": "2026-07-31T08:11:30Z",
       "do_kiedy": "",
       "obie_strony": true
     },
@@ -62,141 +62,128 @@
       "drogi": [
         "434"
       ],
-      "opoznienie_s": 1904,
-      "dlugosc_m": 1819,
+      "opoznienie_s": 1282,
+      "dlugosc_m": 2291,
       "od_kiedy": "2026-12-14T12:01:46Z",
-      "do_kiedy": "2026-12-14T16:09:45Z"
+      "do_kiedy": "2026-12-14T16:05:45Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 3,
-      "od": "Mechlin (432)",
-      "do": "Śrem ul. Gostyńska (434) (432)",
-      "drogi": [
-        "432",
-        "434"
-      ],
-      "opoznienie_s": 651,
-      "dlugosc_m": 3939,
-      "od_kiedy": "2026-12-14T14:14:46Z",
-      "do_kiedy": "2026-12-14T15:05:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Józefa Piłsudskiego",
-      "do": "Rondo Premiera Stanisława Mikołajczyka",
-      "drogi": [],
-      "opoznienie_s": 343,
-      "dlugosc_m": 588,
-      "od_kiedy": "2026-12-14T13:43:15Z",
-      "do_kiedy": "2026-12-14T14:59:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Sosnowiec (436)",
-      "do": "Grzymisław (434) (436)",
-      "drogi": [
-        "436"
-      ],
-      "opoznienie_s": 270,
-      "dlugosc_m": 373,
-      "od_kiedy": "2026-12-14T14:16:45Z",
-      "do_kiedy": "2026-12-14T14:57:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Zbrudzewo (434)",
-      "do": "Śrem ul. Piłsudskiego (432) (434)",
-      "drogi": [
-        "434"
-      ],
-      "opoznienie_s": 184,
-      "dlugosc_m": 586,
-      "od_kiedy": "2026-12-14T14:09:47Z",
-      "do_kiedy": "2026-12-14T14:54:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Mechlin (432)",
-      "do": "Śrem ul. Piłsudskiego (434) (432)",
-      "drogi": [
-        "432",
-        "434"
-      ],
-      "opoznienie_s": 168,
-      "dlugosc_m": 343,
-      "od_kiedy": "2026-12-14T14:08:45Z",
-      "do_kiedy": "2026-12-14T14:53:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Tytusa Działyńskiego",
-      "do": "Rondo Powstańców Wielkopolskich",
-      "drogi": [],
-      "opoznienie_s": 149,
-      "dlugosc_m": 225,
-      "od_kiedy": "2026-12-14T14:20:45Z",
-      "do_kiedy": "2026-12-14T14:52:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Śrem ul. Grottgera (310)",
-      "do": "Śrem ul. Kilińskiego (432) (310)",
-      "drogi": [],
-      "opoznienie_s": 114,
-      "dlugosc_m": 329,
-      "od_kiedy": "2026-12-14T14:12:15Z",
-      "do_kiedy": "2026-12-14T14:52:45Z"
-    },
-    {
-      "opis": "Korek",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 2,
       "od": "Śrem ul. Staszica (432)",
-      "do": "Śrem ul. Bora-Komorowskiego (432)",
+      "do": "Śrem ul. Gostyńska (434) (432)",
       "drogi": [
         "432"
       ],
-      "opoznienie_s": 214,
-      "dlugosc_m": 1131,
-      "od_kiedy": "2026-12-14T13:43:15Z",
-      "do_kiedy": "2026-12-14T14:53:45Z"
+      "opoznienie_s": 334,
+      "dlugosc_m": 1236,
+      "od_kiedy": "2026-12-14T14:50:45Z",
+      "do_kiedy": "2026-12-14T15:30:45Z"
     },
     {
-      "opis": "Korek",
+      "opis": "Zatrzymany ruch drogowy",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
-      "waga": 2,
+      "waga": 3,
       "od": "Gostyńska (Powstańców Wielkopolskich)",
       "do": "Kilińskiego (Powstańców Wielkopolskich)",
       "drogi": [
         "432"
       ],
-      "opoznienie_s": 188,
-      "dlugosc_m": 777,
-      "od_kiedy": "2026-12-14T14:14:19Z",
-      "do_kiedy": "2026-12-14T14:53:45Z"
+      "opoznienie_s": 295,
+      "dlugosc_m": 854,
+      "od_kiedy": "2026-12-14T14:44:45Z",
+      "do_kiedy": "2026-12-14T15:28:45Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Śrem ul. Kilińskiego (432) (310)",
+      "do": "Śrem ul. Grottgera (310)",
+      "drogi": [],
+      "opoznienie_s": 193,
+      "dlugosc_m": 428,
+      "od_kiedy": "2026-12-14T14:59:46Z",
+      "do_kiedy": "2026-12-14T15:22:45Z",
+      "obie_strony": true
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Stanisława Wojciechowskiego",
+      "do": "Kawcze",
+      "drogi": [],
+      "opoznienie_s": 191,
+      "dlugosc_m": 301,
+      "od_kiedy": "2026-12-14T14:42:45Z",
+      "do_kiedy": "2026-12-14T15:22:45Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Powstańców Wielkopolskich (Gostyńska)",
+      "do": "Staszica (Gostyńska)",
+      "drogi": [
+        "432"
+      ],
+      "opoznienie_s": 160,
+      "dlugosc_m": 525,
+      "od_kiedy": "2026-12-14T15:00:45Z",
+      "do_kiedy": "2026-12-14T15:22:45Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Śrem ul. 1 Maja (432)",
+      "do": "Śrem ul. Bora-Komorowskiego (432)",
+      "drogi": [
+        "432"
+      ],
+      "opoznienie_s": 155,
+      "dlugosc_m": 435,
+      "od_kiedy": "2026-12-14T13:43:15Z",
+      "do_kiedy": "2026-12-14T15:23:45Z"
+    },
+    {
+      "opis": "Korek",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 2,
+      "od": "Śrem ul. Gostyńska (434) (432)",
+      "do": "Śrem ul. Staszica (432)",
+      "drogi": [
+        "432"
+      ],
+      "opoznienie_s": 187,
+      "dlugosc_m": 984,
+      "od_kiedy": "2026-12-14T14:57:15Z",
+      "do_kiedy": "2026-12-14T15:22:45Z"
+    },
+    {
+      "opis": "Powolny ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 1,
+      "od": "Śrem ul. Piłsudskiego (434) (432)",
+      "do": "Śrem ul. Gostyńska (434) (432)",
+      "drogi": [
+        "432",
+        "434"
+      ],
+      "opoznienie_s": 244,
+      "dlugosc_m": 3400,
+      "od_kiedy": "2026-12-14T14:14:46Z",
+      "do_kiedy": "2026-12-14T15:22:45Z"
     },
     {
       "opis": "Roboty drogowe",
