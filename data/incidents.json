@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-12-15T07:34:21+00:00",
-  "pobrano_lokalnie": "2026-12-15T08:34:21+01:00",
+  "pobrano_utc": "2026-12-15T08:04:19+00:00",
+  "pobrano_lokalnie": "2026-12-15T09:04:19+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 16,
-  "zdarzen_przy_trasach": 13,
+  "zdarzen_w_prostokacie": 11,
+  "zdarzen_przy_trasach": 8,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 356,
+    "zapytan": 357,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -30,59 +30,28 @@
       "kategoria": 8,
       "kategoria_nazwa": "zamkniecie",
       "waga": 4,
-      "od": "Śrem",
-      "do": "Generała Władysława Sikorskiego",
+      "od": "Generała Władysława Sikorskiego",
+      "do": "Śrem",
       "drogi": [],
       "opoznienie_s": null,
-      "dlugosc_m": 89,
-      "od_kiedy": "2026-12-15T05:18:45Z",
-      "do_kiedy": ""
+      "dlugosc_m": 72,
+      "od_kiedy": "2026-12-14T14:34:15Z",
+      "do_kiedy": "",
+      "obie_strony": true
     },
     {
       "opis": "Zamknięto",
       "kategoria": 8,
       "kategoria_nazwa": "zamkniecie",
       "waga": 4,
-      "od": "Józefa Piłsudskiego",
-      "do": "Księdza Jerzego Popiełuszki",
+      "od": "Księdza Jerzego Popiełuszki",
+      "do": "Józefa Piłsudskiego",
       "drogi": [],
       "opoznienie_s": null,
       "dlugosc_m": 79,
-      "od_kiedy": "2026-07-31T08:11:30Z",
+      "od_kiedy": "2026-07-30T18:09:30Z",
       "do_kiedy": "",
       "obie_strony": true
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Mechlin (432)",
-      "do": "Śrem ul. Piłsudskiego (434) (432)",
-      "drogi": [
-        "432",
-        "434"
-      ],
-      "opoznienie_s": 715,
-      "dlugosc_m": 1506,
-      "od_kiedy": "2026-12-15T06:09:15Z",
-      "do_kiedy": "2026-12-15T07:54:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Mechlin (432)",
-      "do": "Śrem ul. Gostyńska (434) (432)",
-      "drogi": [
-        "432",
-        "434"
-      ],
-      "opoznienie_s": 703,
-      "dlugosc_m": 3177,
-      "od_kiedy": "2026-12-15T05:43:15Z",
-      "do_kiedy": "2026-12-15T08:15:45Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
@@ -94,65 +63,26 @@
       "drogi": [
         "434"
       ],
-      "opoznienie_s": 576,
-      "dlugosc_m": 1054,
+      "opoznienie_s": 292,
+      "dlugosc_m": 799,
       "od_kiedy": "2026-12-15T05:43:15Z",
-      "do_kiedy": "2026-12-15T07:53:45Z"
+      "do_kiedy": "2026-12-15T08:28:15Z"
     },
     {
-      "opis": "Zatrzymany ruch drogowy",
+      "opis": "Korek",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Śrem ul. Piłsudskiego (432) (434)",
-      "do": "Rudunek (434)",
+      "waga": 2,
+      "od": "Mechlin (432)",
+      "do": "Śrem ul. Gostyńska (434) (432)",
       "drogi": [
+        "432",
         "434"
       ],
-      "opoznienie_s": 504,
-      "dlugosc_m": 211,
-      "od_kiedy": "2026-12-15T07:32:15Z",
-      "do_kiedy": "2026-12-15T07:52:45Z",
-      "obie_strony": true
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Stanisława Wojciechowskiego",
-      "do": "Kawcze",
-      "drogi": [],
-      "opoznienie_s": 484,
-      "dlugosc_m": 609,
-      "od_kiedy": "2026-12-15T06:18:45Z",
-      "do_kiedy": "2026-12-15T08:02:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Józefa Piłsudskiego",
-      "do": "Rondo Premiera Stanisława Mikołajczyka",
-      "drogi": [],
-      "opoznienie_s": 216,
-      "dlugosc_m": 409,
-      "od_kiedy": "2026-12-15T07:06:45Z",
-      "do_kiedy": "2026-12-15T07:52:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Leśna",
-      "do": "Średzka",
-      "drogi": [],
-      "opoznienie_s": 112,
-      "dlugosc_m": 176,
-      "od_kiedy": "2026-12-15T06:30:15Z",
-      "do_kiedy": "2026-12-15T07:52:45Z"
+      "opoznienie_s": 313,
+      "dlugosc_m": 2931,
+      "od_kiedy": "2026-12-15T05:43:15Z",
+      "do_kiedy": "2026-12-15T08:29:15Z"
     },
     {
       "opis": "Roboty drogowe",
