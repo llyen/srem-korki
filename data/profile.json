@@ -1,16 +1,16 @@
 {
   "min_probek": 3,
-  "pomiarow_lacznie": 54875,
+  "pomiarow_lacznie": 54883,
   "pomiarow_trasy_wycofane": 62,
   "pomiarow_trasy": {
-    "obwodnica-plac20": 6854,
-    "od-czmonia-plac20": 6849,
-    "od-srody-plac20": 6852,
-    "od-gostynia-staszica": 6852,
-    "od-leszna-most-bp": 6852,
-    "od-czempinia-rondo-ak": 6851,
-    "objazd-gostynska": 6854,
-    "wyjazd-plac20-czmon": 6849
+    "obwodnica-plac20": 6855,
+    "od-czmonia-plac20": 6850,
+    "od-srody-plac20": 6853,
+    "od-gostynia-staszica": 6853,
+    "od-leszna-most-bp": 6853,
+    "od-czempinia-rondo-ak": 6852,
+    "objazd-gostynska": 6855,
+    "wyjazd-plac20-czmon": 6850
   },
   "dni_pomiarowe": 106,
   "od": "2026-09-01",
@@ -406,8 +406,8 @@
         "probek": 90
       },
       "2-19": {
-        "mediana_opoznienia_s": 11,
-        "probek": 42
+        "mediana_opoznienia_s": 12,
+        "probek": 43
       }
     },
     "od-czmonia-plac20": {
@@ -801,7 +801,7 @@
       },
       "2-19": {
         "mediana_opoznienia_s": 27,
-        "probek": 42
+        "probek": 43
       }
     },
     "od-srody-plac20": {
@@ -1194,8 +1194,8 @@
         "probek": 90
       },
       "2-19": {
-        "mediana_opoznienia_s": 20,
-        "probek": 42
+        "mediana_opoznienia_s": 21,
+        "probek": 43
       }
     },
     "od-gostynia-staszica": {
@@ -1589,7 +1589,7 @@
       },
       "2-19": {
         "mediana_opoznienia_s": 27,
-        "probek": 42
+        "probek": 43
       }
     },
     "od-leszna-most-bp": {
@@ -1983,7 +1983,7 @@
       },
       "2-19": {
         "mediana_opoznienia_s": 97,
-        "probek": 42
+        "probek": 43
       }
     },
     "od-czempinia-rondo-ak": {
@@ -2376,8 +2376,8 @@
         "probek": 90
       },
       "2-19": {
-        "mediana_opoznienia_s": 51,
-        "probek": 42
+        "mediana_opoznienia_s": 52,
+        "probek": 43
       }
     },
     "objazd-gostynska": {
@@ -2770,8 +2770,8 @@
         "probek": 90
       },
       "2-19": {
-        "mediana_opoznienia_s": 36,
-        "probek": 42
+        "mediana_opoznienia_s": 37,
+        "probek": 43
       }
     },
     "wyjazd-plac20-czmon": {
@@ -3165,7 +3165,7 @@
       },
       "2-19": {
         "mediana_opoznienia_s": 24,
-        "probek": 42
+        "probek": 43
       }
     }
   }
