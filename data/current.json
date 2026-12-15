@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-15T06:24:18+00:00",
-  "pobrano_lokalnie": "2026-12-15T07:24:18+01:00",
+  "pobrano_utc": "2026-12-15T06:34:17+00:00",
+  "pobrano_lokalnie": "2026-12-15T07:34:17+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 7464,
+    "zapytan": 7472,
     "budzet": 18500
   },
   "trasy": [
@@ -15,12 +15,12 @@
       "skad": "rondo Mikołajczyka (przy BP)",
       "dokad": "Plac 20 Października",
       "uwaga": "Trasa prowadzi mostem Majora Stefana Chosłowskiego na północy miasta, a nie remontowanym mostem Kęszyckiego. Jest krótka (ok. 2,1 km), więc zator widać na niej wyraźniej niż na trasach dojazdowych, gdzie kilka minut postoju rozkłada się na 8 km.",
-      "czas_s": 225,
+      "czas_s": 234,
       "czas_bez_ruchu_s": 185,
-      "opoznienie_s": 40,
-      "opoznienie_wzgl_typowego_s": 1,
+      "opoznienie_s": 49,
+      "opoznienie_wzgl_typowego_s": 7,
       "dlugosc_m": 2115,
-      "ratio": 1.216,
+      "ratio": 1.265,
       "poziom": "umiarkowanie"
     },
     {
@@ -31,13 +31,13 @@
       "skad": "Czmoń (DW434)",
       "dokad": "Plac 20 Października",
       "uwaga": "",
-      "czas_s": 834,
+      "czas_s": 1085,
       "czas_bez_ruchu_s": 595,
-      "opoznienie_s": 239,
-      "opoznienie_wzgl_typowego_s": 133,
+      "opoznienie_s": 490,
+      "opoznienie_wzgl_typowego_s": 390,
       "dlugosc_m": 10738,
-      "ratio": 1.402,
-      "poziom": "utrudnienia"
+      "ratio": 1.824,
+      "poziom": "korek"
     },
     {
       "id": "od-srody-plac20",
@@ -47,13 +47,13 @@
       "skad": "DW432 przy Lucinach (od Środy Wlkp.)",
       "dokad": "Plac 20 Października",
       "uwaga": "",
-      "czas_s": 831,
-      "czas_bez_ruchu_s": 401,
-      "opoznienie_s": 430,
-      "opoznienie_wzgl_typowego_s": 368,
-      "dlugosc_m": 7127,
-      "ratio": 2.072,
-      "poziom": "korek"
+      "czas_s": 1118,
+      "czas_bez_ruchu_s": 656,
+      "opoznienie_s": 462,
+      "opoznienie_wzgl_typowego_s": 352,
+      "dlugosc_m": 10382,
+      "ratio": 1.704,
+      "poziom": "utrudnienia"
     },
     {
       "id": "od-gostynia-staszica",
@@ -63,12 +63,12 @@
       "skad": "DW434 przy Drzonku (od Dolska i Gostynia)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "",
-      "czas_s": 908,
+      "czas_s": 852,
       "czas_bez_ruchu_s": 306,
-      "opoznienie_s": 602,
-      "opoznienie_wzgl_typowego_s": 527,
+      "opoznienie_s": 546,
+      "opoznienie_wzgl_typowego_s": 470,
       "dlugosc_m": 5524,
-      "ratio": 2.967,
+      "ratio": 2.784,
       "poziom": "korek"
     },
     {
@@ -79,12 +79,12 @@
       "skad": "DW432 przy Wyrzece (od Krzywinia)",
       "dokad": "rondo Mikołajczyka (przy BP)",
       "uwaga": "Most Kęszyckiego przepuszcza ruch wyłącznie w stronę Poznania, więc to jedyny kierunek, w którym da się nim jechać. Trasa przechodzi przez oba mosty: Kęszyckiego i Chosłowskiego. Punkt pośredni na wschodnim wylocie mostu Kęszyckiego gwarantuje, że pomiar dotyczy przejazdu przez remontowany most, a nie objazdu obwodnicą.",
-      "czas_s": 1008,
+      "czas_s": 1020,
       "czas_bez_ruchu_s": 701,
-      "opoznienie_s": 307,
-      "opoznienie_wzgl_typowego_s": 4,
+      "opoznienie_s": 319,
+      "opoznienie_wzgl_typowego_s": 10,
       "dlugosc_m": 10310,
-      "ratio": 1.438,
+      "ratio": 1.455,
       "poziom": "utrudnienia"
     },
     {
@@ -95,12 +95,12 @@
       "skad": "DW310 przy Manieczkach (od Czempinia)",
       "dokad": "rondo Armii Krajowej (przy jednostce)",
       "uwaga": "",
-      "czas_s": 552,
+      "czas_s": 557,
       "czas_bez_ruchu_s": 406,
-      "opoznienie_s": 146,
+      "opoznienie_s": 151,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 6953,
-      "ratio": 1.36,
+      "ratio": 1.372,
       "poziom": "umiarkowanie"
     },
     {
@@ -111,12 +111,12 @@
       "skad": "rondo Mikołajczyka (przy BP)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "To trasa, którą prowadzony jest objazd zamkniętego kierunku na moście Kęszyckiego. Z 4,8 km przypada 3,9 km na samą obwodnicę i 0,8 km na ul. Gostyńską. Punkt pośredni na obwodnicy gwarantuje, że pomiar dotyczy objazdu, a nie przejazdu przez miasto.",
-      "czas_s": 1100,
+      "czas_s": 1218,
       "czas_bez_ruchu_s": 268,
-      "opoznienie_s": 832,
-      "opoznienie_wzgl_typowego_s": 734,
+      "opoznienie_s": 950,
+      "opoznienie_wzgl_typowego_s": 905,
       "dlugosc_m": 4853,
-      "ratio": 4.104,
+      "ratio": 4.545,
       "poziom": "korek"
     },
     {
@@ -127,12 +127,12 @@
       "skad": "Plac 20 Października",
       "dokad": "Czmoń (DW434)",
       "uwaga": "",
-      "czas_s": 1025,
-      "czas_bez_ruchu_s": 609,
-      "opoznienie_s": 416,
-      "opoznienie_wzgl_typowego_s": 328,
-      "dlugosc_m": 10746,
-      "ratio": 1.683,
+      "czas_s": 1015,
+      "czas_bez_ruchu_s": 630,
+      "opoznienie_s": 385,
+      "opoznienie_wzgl_typowego_s": 300,
+      "dlugosc_m": 11434,
+      "ratio": 1.611,
       "poziom": "utrudnienia"
     }
   ],
