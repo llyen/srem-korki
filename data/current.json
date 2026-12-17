@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-17T14:04:23+00:00",
-  "pobrano_lokalnie": "2026-12-17T15:04:23+01:00",
+  "pobrano_utc": "2026-12-17T14:14:19+00:00",
+  "pobrano_lokalnie": "2026-12-17T15:14:19+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 8792,
+    "zapytan": 8800,
     "budzet": 18500
   },
   "trasy": [
@@ -15,12 +15,12 @@
       "skad": "rondo Mikołajczyka (przy BP)",
       "dokad": "Plac 20 Października",
       "uwaga": "Trasa prowadzi mostem Majora Stefana Chosłowskiego na północy miasta, a nie remontowanym mostem Kęszyckiego. Jest krótka (ok. 2,1 km), więc zator widać na niej wyraźniej niż na trasach dojazdowych, gdzie kilka minut postoju rozkłada się na 8 km.",
-      "czas_s": 228,
+      "czas_s": 240,
       "czas_bez_ruchu_s": 185,
-      "opoznienie_s": 43,
-      "opoznienie_wzgl_typowego_s": 13,
+      "opoznienie_s": 55,
+      "opoznienie_wzgl_typowego_s": 25,
       "dlugosc_m": 2115,
-      "ratio": 1.232,
+      "ratio": 1.297,
       "poziom": "umiarkowanie"
     },
     {
@@ -47,13 +47,13 @@
       "skad": "DW432 przy Lucinach (od Środy Wlkp.)",
       "dokad": "Plac 20 Października",
       "uwaga": "",
-      "czas_s": 811,
-      "czas_bez_ruchu_s": 401,
-      "opoznienie_s": 410,
-      "opoznienie_wzgl_typowego_s": 370,
-      "dlugosc_m": 7127,
-      "ratio": 2.022,
-      "poziom": "korek"
+      "czas_s": 590,
+      "czas_bez_ruchu_s": 529,
+      "opoznienie_s": 61,
+      "opoznienie_wzgl_typowego_s": 0,
+      "dlugosc_m": 7915,
+      "ratio": 1.115,
+      "poziom": "plynnie"
     },
     {
       "id": "od-gostynia-staszica",
@@ -63,12 +63,12 @@
       "skad": "DW434 przy Drzonku (od Dolska i Gostynia)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "",
-      "czas_s": 577,
+      "czas_s": 601,
       "czas_bez_ruchu_s": 306,
-      "opoznienie_s": 271,
-      "opoznienie_wzgl_typowego_s": 180,
+      "opoznienie_s": 295,
+      "opoznienie_wzgl_typowego_s": 201,
       "dlugosc_m": 5524,
-      "ratio": 1.886,
+      "ratio": 1.964,
       "poziom": "utrudnienia"
     },
     {
@@ -79,13 +79,13 @@
       "skad": "DW432 przy Wyrzece (od Krzywinia)",
       "dokad": "rondo Mikołajczyka (przy BP)",
       "uwaga": "Most Kęszyckiego przepuszcza ruch wyłącznie w stronę Poznania, więc to jedyny kierunek, w którym da się nim jechać. Trasa przechodzi przez oba mosty: Kęszyckiego i Chosłowskiego. Punkt pośredni na wschodnim wylocie mostu Kęszyckiego gwarantuje, że pomiar dotyczy przejazdu przez remontowany most, a nie objazdu obwodnicą.",
-      "czas_s": 1187,
-      "czas_bez_ruchu_s": 619,
-      "opoznienie_s": 568,
-      "opoznienie_wzgl_typowego_s": 310,
-      "dlugosc_m": 9670,
-      "ratio": 1.918,
-      "poziom": "korek"
+      "czas_s": 1042,
+      "czas_bez_ruchu_s": 701,
+      "opoznienie_s": 341,
+      "opoznienie_wzgl_typowego_s": 106,
+      "dlugosc_m": 10310,
+      "ratio": 1.486,
+      "poziom": "utrudnienia"
     },
     {
       "id": "od-czempinia-rondo-ak",
@@ -95,12 +95,12 @@
       "skad": "DW310 przy Manieczkach (od Czempinia)",
       "dokad": "rondo Armii Krajowej (przy jednostce)",
       "uwaga": "",
-      "czas_s": 524,
+      "czas_s": 526,
       "czas_bez_ruchu_s": 406,
-      "opoznienie_s": 118,
+      "opoznienie_s": 120,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 6953,
-      "ratio": 1.291,
+      "ratio": 1.296,
       "poziom": "umiarkowanie"
     },
     {
@@ -114,7 +114,7 @@
       "czas_s": 1239,
       "czas_bez_ruchu_s": 268,
       "opoznienie_s": 971,
-      "opoznienie_wzgl_typowego_s": 930,
+      "opoznienie_wzgl_typowego_s": 926,
       "dlugosc_m": 4853,
       "ratio": 4.623,
       "poziom": "korek"
@@ -127,13 +127,13 @@
       "skad": "Plac 20 Października",
       "dokad": "Czmoń (DW434)",
       "uwaga": "",
-      "czas_s": 677,
+      "czas_s": 729,
       "czas_bez_ruchu_s": 609,
-      "opoznienie_s": 68,
-      "opoznienie_wzgl_typowego_s": 0,
+      "opoznienie_s": 120,
+      "opoznienie_wzgl_typowego_s": 54,
       "dlugosc_m": 10746,
-      "ratio": 1.112,
-      "poziom": "plynnie"
+      "ratio": 1.197,
+      "poziom": "umiarkowanie"
     }
   ],
   "bledy": []
