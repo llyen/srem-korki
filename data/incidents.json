@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-12-17T17:12:22+00:00",
-  "pobrano_lokalnie": "2026-12-17T18:12:22+01:00",
+  "pobrano_utc": "2026-12-17T17:52:20+00:00",
+  "pobrano_lokalnie": "2026-12-17T18:52:20+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 8,
-  "zdarzen_przy_trasach": 7,
+  "zdarzen_w_prostokacie": 6,
+  "zdarzen_przy_trasach": 5,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 423,
+    "zapytan": 424,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -17,11 +17,11 @@
       "kategoria": 8,
       "kategoria_nazwa": "zamkniecie",
       "waga": 4,
-      "od": "Tylna",
+      "od": "Poznańska / Księdza Jana Kajetańczyka",
       "do": "Rondo Powstańców Wielkopolskich",
       "drogi": [],
       "opoznienie_s": null,
-      "dlugosc_m": 731,
+      "dlugosc_m": 758,
       "od_kiedy": "2026-07-29T17:40:00Z",
       "do_kiedy": ""
     },
@@ -34,7 +34,7 @@
       "do": "Śrem",
       "drogi": [],
       "opoznienie_s": null,
-      "dlugosc_m": 161,
+      "dlugosc_m": 108,
       "od_kiedy": "2026-12-17T11:53:15Z",
       "do_kiedy": ""
     },
@@ -43,43 +43,14 @@
       "kategoria": 8,
       "kategoria_nazwa": "zamkniecie",
       "waga": 4,
-      "od": "Księdza Jerzego Popiełuszki",
-      "do": "Józefa Piłsudskiego",
+      "od": "Józefa Piłsudskiego",
+      "do": "Księdza Jerzego Popiełuszki",
       "drogi": [],
       "opoznienie_s": null,
       "dlugosc_m": 79,
-      "od_kiedy": "2026-07-30T18:13:00Z",
+      "od_kiedy": "2026-07-31T08:21:30Z",
       "do_kiedy": "",
       "obie_strony": true
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Stanisława Wojciechowskiego",
-      "do": "Kawcze",
-      "drogi": [],
-      "opoznienie_s": 438,
-      "dlugosc_m": 609,
-      "od_kiedy": "2026-12-17T10:37:15Z",
-      "do_kiedy": "2026-12-17T17:39:15Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Śrem ul. Piłsudskiego (434) (432)",
-      "do": "Śrem ul. Gostyńska (434) (432)",
-      "drogi": [
-        "432",
-        "434"
-      ],
-      "opoznienie_s": 373,
-      "dlugosc_m": 2633,
-      "od_kiedy": "2026-12-17T16:58:15Z",
-      "do_kiedy": "2026-12-17T17:36:15Z"
     },
     {
       "opis": "Roboty drogowe; Nowy układ robót drogowych",
