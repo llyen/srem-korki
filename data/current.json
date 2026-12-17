@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-17T15:14:18+00:00",
-  "pobrano_lokalnie": "2026-12-17T16:14:18+01:00",
+  "pobrano_utc": "2026-12-17T15:24:18+00:00",
+  "pobrano_lokalnie": "2026-12-17T16:24:18+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 8848,
+    "zapytan": 8856,
     "budzet": 18500
   },
   "trasy": [
@@ -31,12 +31,12 @@
       "skad": "Czmoń (DW434)",
       "dokad": "Plac 20 Października",
       "uwaga": "",
-      "czas_s": 673,
+      "czas_s": 672,
       "czas_bez_ruchu_s": 595,
-      "opoznienie_s": 78,
+      "opoznienie_s": 77,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 10738,
-      "ratio": 1.131,
+      "ratio": 1.129,
       "poziom": "plynnie"
     },
     {
@@ -47,13 +47,13 @@
       "skad": "DW432 przy Lucinach (od Środy Wlkp.)",
       "dokad": "Plac 20 Października",
       "uwaga": "",
-      "czas_s": 792,
+      "czas_s": 680,
       "czas_bez_ruchu_s": 401,
-      "opoznienie_s": 391,
-      "opoznienie_wzgl_typowego_s": 338,
+      "opoznienie_s": 279,
+      "opoznienie_wzgl_typowego_s": 221,
       "dlugosc_m": 7127,
-      "ratio": 1.975,
-      "poziom": "korek"
+      "ratio": 1.696,
+      "poziom": "utrudnienia"
     },
     {
       "id": "od-gostynia-staszica",
@@ -63,13 +63,13 @@
       "skad": "DW434 przy Drzonku (od Dolska i Gostynia)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "",
-      "czas_s": 1120,
-      "czas_bez_ruchu_s": 894,
-      "opoznienie_s": 226,
-      "opoznienie_wzgl_typowego_s": 66,
-      "dlugosc_m": 13283,
-      "ratio": 1.253,
-      "poziom": "umiarkowanie"
+      "czas_s": 975,
+      "czas_bez_ruchu_s": 854,
+      "opoznienie_s": 121,
+      "opoznienie_wzgl_typowego_s": 0,
+      "dlugosc_m": 13292,
+      "ratio": 1.142,
+      "poziom": "plynnie"
     },
     {
       "id": "od-leszna-most-bp",
@@ -79,12 +79,12 @@
       "skad": "DW432 przy Wyrzece (od Krzywinia)",
       "dokad": "rondo Mikołajczyka (przy BP)",
       "uwaga": "Most Kęszyckiego przepuszcza ruch wyłącznie w stronę Poznania, więc to jedyny kierunek, w którym da się nim jechać. Trasa przechodzi przez oba mosty: Kęszyckiego i Chosłowskiego. Punkt pośredni na wschodnim wylocie mostu Kęszyckiego gwarantuje, że pomiar dotyczy przejazdu przez remontowany most, a nie objazdu obwodnicą.",
-      "czas_s": 1159,
+      "czas_s": 1129,
       "czas_bez_ruchu_s": 701,
-      "opoznienie_s": 458,
-      "opoznienie_wzgl_typowego_s": 223,
+      "opoznienie_s": 428,
+      "opoznienie_wzgl_typowego_s": 199,
       "dlugosc_m": 10310,
-      "ratio": 1.653,
+      "ratio": 1.611,
       "poziom": "utrudnienia"
     },
     {
@@ -95,13 +95,13 @@
       "skad": "DW310 przy Manieczkach (od Czempinia)",
       "dokad": "rondo Armii Krajowej (przy jednostce)",
       "uwaga": "",
-      "czas_s": 541,
+      "czas_s": 727,
       "czas_bez_ruchu_s": 406,
-      "opoznienie_s": 135,
-      "opoznienie_wzgl_typowego_s": 0,
+      "opoznienie_s": 321,
+      "opoznienie_wzgl_typowego_s": 223,
       "dlugosc_m": 6953,
-      "ratio": 1.333,
-      "poziom": "umiarkowanie"
+      "ratio": 1.791,
+      "poziom": "utrudnienia"
     },
     {
       "id": "objazd-gostynska",
@@ -111,12 +111,12 @@
       "skad": "rondo Mikołajczyka (przy BP)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "To trasa, którą prowadzony jest objazd zamkniętego kierunku na moście Kęszyckiego. Z 4,8 km przypada 3,9 km na samą obwodnicę i 0,8 km na ul. Gostyńską. Punkt pośredni na obwodnicy gwarantuje, że pomiar dotyczy objazdu, a nie przejazdu przez miasto.",
-      "czas_s": 1350,
+      "czas_s": 1584,
       "czas_bez_ruchu_s": 268,
-      "opoznienie_s": 1082,
-      "opoznienie_wzgl_typowego_s": 1013,
+      "opoznienie_s": 1316,
+      "opoznienie_wzgl_typowego_s": 1250,
       "dlugosc_m": 4853,
-      "ratio": 5.037,
+      "ratio": 5.91,
       "poziom": "korek"
     },
     {
@@ -127,13 +127,13 @@
       "skad": "Plac 20 Października",
       "dokad": "Czmoń (DW434)",
       "uwaga": "",
-      "czas_s": 707,
+      "czas_s": 694,
       "czas_bez_ruchu_s": 609,
-      "opoznienie_s": 98,
-      "opoznienie_wzgl_typowego_s": 15,
+      "opoznienie_s": 85,
+      "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 10746,
-      "ratio": 1.161,
-      "poziom": "umiarkowanie"
+      "ratio": 1.14,
+      "poziom": "plynnie"
     }
   ],
   "bledy": []
