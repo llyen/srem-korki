@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-12-17T13:34:21+00:00",
-  "pobrano_lokalnie": "2026-12-17T14:34:21+01:00",
+  "pobrano_utc": "2026-12-17T14:04:26+00:00",
+  "pobrano_lokalnie": "2026-12-17T15:04:26+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 15,
-  "zdarzen_przy_trasach": 14,
+  "zdarzen_w_prostokacie": 14,
+  "zdarzen_przy_trasach": 13,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 416,
+    "zapytan": 417,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -34,7 +34,7 @@
       "do": "Śrem",
       "drogi": [],
       "opoznienie_s": null,
-      "dlugosc_m": 161,
+      "dlugosc_m": 222,
       "od_kiedy": "2026-12-17T11:53:15Z",
       "do_kiedy": ""
     },
@@ -43,14 +43,29 @@
       "kategoria": 8,
       "kategoria_nazwa": "zamkniecie",
       "waga": 4,
-      "od": "Księdza Jerzego Popiełuszki",
-      "do": "Józefa Piłsudskiego",
+      "od": "Józefa Piłsudskiego",
+      "do": "Księdza Jerzego Popiełuszki",
       "drogi": [],
       "opoznienie_s": null,
       "dlugosc_m": 79,
-      "od_kiedy": "2026-07-30T18:13:00Z",
+      "od_kiedy": "2026-07-31T08:21:30Z",
       "do_kiedy": "",
       "obie_strony": true
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Zbrudzewo (434)",
+      "do": "Śrem ul. Piłsudskiego (432) (434)",
+      "drogi": [
+        "434"
+      ],
+      "opoznienie_s": 812,
+      "dlugosc_m": 865,
+      "od_kiedy": "2026-12-17T13:18:15Z",
+      "do_kiedy": "2026-12-17T14:39:45Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
@@ -63,10 +78,23 @@
         "432",
         "434"
       ],
-      "opoznienie_s": 1079,
+      "opoznienie_s": 808,
       "dlugosc_m": 3939,
       "od_kiedy": "2026-12-17T09:55:15Z",
-      "do_kiedy": "2026-12-17T14:15:45Z"
+      "do_kiedy": "2026-12-17T14:31:45Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Stanisława Wojciechowskiego",
+      "do": "Kawcze",
+      "drogi": [],
+      "opoznienie_s": 481,
+      "dlugosc_m": 301,
+      "od_kiedy": "2026-12-17T10:37:15Z",
+      "do_kiedy": "2026-12-17T14:24:45Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
@@ -79,53 +107,10 @@
         "432",
         "434"
       ],
-      "opoznienie_s": 1044,
-      "dlugosc_m": 1506,
+      "opoznienie_s": 403,
+      "dlugosc_m": 940,
       "od_kiedy": "2026-12-17T13:12:15Z",
-      "do_kiedy": "2026-12-17T14:28:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Zbrudzewo (434)",
-      "do": "Śrem ul. Piłsudskiego (432) (434)",
-      "drogi": [
-        "434"
-      ],
-      "opoznienie_s": 718,
-      "dlugosc_m": 586,
-      "od_kiedy": "2026-12-17T13:18:15Z",
-      "do_kiedy": "2026-12-17T14:07:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Borgowo (434)",
-      "do": "Śrem ul. Gostyńska (432) (434)",
-      "drogi": [
-        "434"
-      ],
-      "opoznienie_s": 697,
-      "dlugosc_m": 1207,
-      "od_kiedy": "2026-12-17T12:18:45Z",
-      "do_kiedy": "2026-12-17T14:23:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Stanisława Wojciechowskiego",
-      "do": "Kawcze",
-      "drogi": [],
-      "opoznienie_s": 615,
-      "dlugosc_m": 609,
-      "od_kiedy": "2026-12-17T10:37:15Z",
-      "do_kiedy": "2026-12-17T13:52:45Z"
+      "do_kiedy": "2026-12-17T14:24:45Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
@@ -135,38 +120,25 @@
       "od": "Józefa Piłsudskiego",
       "do": "Rondo Premiera Stanisława Mikołajczyka",
       "drogi": [],
-      "opoznienie_s": 402,
-      "dlugosc_m": 468,
+      "opoznienie_s": 217,
+      "dlugosc_m": 409,
       "od_kiedy": "2026-12-17T12:41:15Z",
-      "do_kiedy": "2026-12-17T14:05:45Z"
+      "do_kiedy": "2026-12-17T14:22:45Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 3,
-      "od": "Sosnowiec (436)",
-      "do": "Grzymisław (434) (436)",
-      "drogi": [
-        "436"
-      ],
-      "opoznienie_s": 391,
-      "dlugosc_m": 373,
-      "od_kiedy": "2026-12-17T12:51:15Z",
-      "do_kiedy": "2026-12-17T13:54:45Z"
-    },
-    {
-      "opis": "Korek",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 2,
-      "od": "Śrem ul. Staszica (432)",
+      "od": "Śrem ul. Bora-Komorowskiego (432)",
       "do": "Śrem ul. Grunwaldzka (310) (432)",
-      "drogi": [],
-      "opoznienie_s": 127,
-      "dlugosc_m": 702,
-      "od_kiedy": "2026-12-17T13:11:45Z",
-      "do_kiedy": "2026-12-17T13:52:45Z"
+      "drogi": [
+        "432"
+      ],
+      "opoznienie_s": 131,
+      "dlugosc_m": 258,
+      "od_kiedy": "2026-12-17T14:02:15Z",
+      "do_kiedy": "2026-12-17T14:22:45Z"
     },
     {
       "opis": "Korek",
@@ -174,14 +146,27 @@
       "kategoria_nazwa": "korek",
       "waga": 2,
       "od": "Śrem ul. Gostyńska (434) (432)",
-      "do": "Śrem ul. Staszica (432)",
+      "do": "Śrem ul. Gostyńska (432)",
       "drogi": [
         "432"
       ],
-      "opoznienie_s": 121,
-      "dlugosc_m": 821,
-      "od_kiedy": "2026-12-17T13:18:15Z",
-      "do_kiedy": "2026-12-17T13:52:45Z"
+      "opoznienie_s": 158,
+      "dlugosc_m": 800,
+      "od_kiedy": "2026-12-17T14:02:15Z",
+      "do_kiedy": "2026-12-17T14:22:45Z"
+    },
+    {
+      "opis": "Powolny ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 1,
+      "od": "Średzka",
+      "do": "Spółdzielcza / Śremska",
+      "drogi": [],
+      "opoznienie_s": 132,
+      "dlugosc_m": 1053,
+      "od_kiedy": "2026-12-17T13:46:45Z",
+      "do_kiedy": "2026-12-17T14:22:45Z"
     },
     {
       "opis": "Roboty drogowe; Nowy układ robót drogowych",
