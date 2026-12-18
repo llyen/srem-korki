@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-12-18T11:12:28+00:00",
-  "pobrano_lokalnie": "2026-12-18T12:12:28+01:00",
+  "pobrano_utc": "2026-12-18T11:52:35+00:00",
+  "pobrano_lokalnie": "2026-12-18T12:52:35+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 10,
+  "zdarzen_w_prostokacie": 11,
   "zdarzen_przy_trasach": 8,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 437,
+    "zapytan": 438,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -47,55 +47,54 @@
       "od": "Stanisława Wojciechowskiego",
       "do": "Kawcze",
       "drogi": [],
-      "opoznienie_s": 943,
+      "opoznienie_s": 624,
       "dlugosc_m": 609,
       "od_kiedy": "2026-12-18T09:57:15Z",
-      "do_kiedy": "2026-12-18T12:10:15Z"
+      "do_kiedy": "2026-12-18T12:24:15Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 3,
-      "od": "Mechlin (432)",
-      "do": "Śrem ul. Gostyńska (434) (432)",
+      "od": "Zbrudzewo (434)",
+      "do": "Śrem ul. Piłsudskiego (432) (434)",
       "drogi": [
-        "432",
         "434"
       ],
-      "opoznienie_s": 811,
-      "dlugosc_m": 3168,
-      "od_kiedy": "2026-12-18T10:22:45Z",
-      "do_kiedy": "2026-12-18T11:36:15Z"
+      "opoznienie_s": 263,
+      "dlugosc_m": 190,
+      "od_kiedy": "2026-12-18T11:43:45Z",
+      "do_kiedy": "2026-12-18T12:16:15Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 3,
-      "od": "Śrem ul. Szkolna (432)",
-      "do": "Śrem ul. Gostyńska (434) (432)",
-      "drogi": [
-        "432",
-        "434"
-      ],
-      "opoznienie_s": 164,
-      "dlugosc_m": 625,
-      "od_kiedy": "2026-12-18T11:10:45Z",
-      "do_kiedy": "2026-12-18T11:31:15Z"
+      "od": "Józefa Piłsudskiego",
+      "do": "Rondo Premiera Stanisława Mikołajczyka",
+      "drogi": [],
+      "opoznienie_s": 206,
+      "dlugosc_m": 409,
+      "od_kiedy": "2026-12-18T11:23:45Z",
+      "do_kiedy": "2026-12-18T12:12:15Z"
     },
     {
       "opis": "Korek",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 2,
-      "od": "Śrem ul. Staszica (432)",
-      "do": "Śrem ul. Grunwaldzka (310) (432)",
-      "drogi": [],
-      "opoznienie_s": 158,
-      "dlugosc_m": 738,
-      "od_kiedy": "2026-12-18T10:59:45Z",
-      "do_kiedy": "2026-12-18T11:31:15Z"
+      "od": "Zbrudzewo (434)",
+      "do": "Borgowo (434)",
+      "drogi": [
+        "432",
+        "434"
+      ],
+      "opoznienie_s": 557,
+      "dlugosc_m": 4580,
+      "od_kiedy": "2026-12-18T10:22:45Z",
+      "do_kiedy": "2026-12-18T12:19:15Z"
     },
     {
       "opis": "Roboty drogowe; Nowy układ robót drogowych",
