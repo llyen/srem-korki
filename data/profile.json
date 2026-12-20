@@ -1,16 +1,16 @@
 {
   "min_probek": 3,
-  "pomiarow_lacznie": 57059,
+  "pomiarow_lacznie": 57067,
   "pomiarow_trasy_wycofane": 62,
   "pomiarow_trasy": {
-    "obwodnica-plac20": 7127,
-    "od-czmonia-plac20": 7122,
-    "od-srody-plac20": 7125,
-    "od-gostynia-staszica": 7125,
-    "od-leszna-most-bp": 7125,
-    "od-czempinia-rondo-ak": 7124,
-    "objazd-gostynska": 7127,
-    "wyjazd-plac20-czmon": 7122
+    "obwodnica-plac20": 7128,
+    "od-czmonia-plac20": 7123,
+    "od-srody-plac20": 7126,
+    "od-gostynia-staszica": 7126,
+    "od-leszna-most-bp": 7126,
+    "od-czempinia-rondo-ak": 7125,
+    "objazd-gostynska": 7128,
+    "wyjazd-plac20-czmon": 7123
   },
   "dni_pomiarowe": 111,
   "od": "2026-09-01",
@@ -267,7 +267,7 @@
       },
       "0-7": {
         "mediana_opoznienia_s": 2,
-        "probek": 84
+        "probek": 85
       },
       "0-8": {
         "mediana_opoznienia_s": 1,
@@ -653,7 +653,7 @@
       },
       "0-7": {
         "mediana_opoznienia_s": 0,
-        "probek": 84
+        "probek": 85
       },
       "0-8": {
         "mediana_opoznienia_s": 0,
@@ -1054,8 +1054,8 @@
         "probek": 91
       },
       "0-7": {
-        "mediana_opoznienia_s": 0,
-        "probek": 84
+        "mediana_opoznienia_s": 1,
+        "probek": 85
       },
       "0-8": {
         "mediana_opoznienia_s": 0,
@@ -1449,7 +1449,7 @@
       },
       "0-7": {
         "mediana_opoznienia_s": 5,
-        "probek": 84
+        "probek": 85
       },
       "0-8": {
         "mediana_opoznienia_s": 2,
@@ -1843,7 +1843,7 @@
       },
       "0-7": {
         "mediana_opoznienia_s": 25,
-        "probek": 84
+        "probek": 85
       },
       "0-8": {
         "mediana_opoznienia_s": 29,
@@ -2237,7 +2237,7 @@
       },
       "0-7": {
         "mediana_opoznienia_s": 8,
-        "probek": 84
+        "probek": 85
       },
       "0-8": {
         "mediana_opoznienia_s": 4,
@@ -2631,7 +2631,7 @@
       },
       "0-7": {
         "mediana_opoznienia_s": 3,
-        "probek": 84
+        "probek": 85
       },
       "0-8": {
         "mediana_opoznienia_s": 0,
@@ -3017,7 +3017,7 @@
       },
       "0-7": {
         "mediana_opoznienia_s": 1,
-        "probek": 84
+        "probek": 85
       },
       "0-8": {
         "mediana_opoznienia_s": 0,
