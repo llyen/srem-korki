@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-21T14:14:23+00:00",
-  "pobrano_lokalnie": "2026-12-21T15:14:23+01:00",
+  "pobrano_utc": "2026-12-21T14:24:20+00:00",
+  "pobrano_lokalnie": "2026-12-21T15:24:20+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 10904,
+    "zapytan": 10912,
     "budzet": 18500
   },
   "trasy": [
@@ -63,13 +63,13 @@
       "skad": "DW434 przy Drzonku (od Dolska i Gostynia)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "",
-      "czas_s": 567,
+      "czas_s": 766,
       "czas_bez_ruchu_s": 306,
-      "opoznienie_s": 261,
-      "opoznienie_wzgl_typowego_s": 180,
+      "opoznienie_s": 460,
+      "opoznienie_wzgl_typowego_s": 362,
       "dlugosc_m": 5524,
-      "ratio": 1.853,
-      "poziom": "utrudnienia"
+      "ratio": 2.503,
+      "poziom": "korek"
     },
     {
       "id": "od-leszna-most-bp",
@@ -79,13 +79,13 @@
       "skad": "DW432 przy Wyrzece (od Krzywinia)",
       "dokad": "rondo Mikołajczyka (przy BP)",
       "uwaga": "Most Kęszyckiego przepuszcza ruch wyłącznie w stronę Poznania, więc to jedyny kierunek, w którym da się nim jechać. Trasa przechodzi przez oba mosty: Kęszyckiego i Chosłowskiego. Punkt pośredni na wschodnim wylocie mostu Kęszyckiego gwarantuje, że pomiar dotyczy przejazdu przez remontowany most, a nie objazdu obwodnicą.",
-      "czas_s": 1624,
-      "czas_bez_ruchu_s": 920,
-      "opoznienie_s": 704,
-      "opoznienie_wzgl_typowego_s": 470,
-      "dlugosc_m": 12531,
-      "ratio": 1.765,
-      "poziom": "utrudnienia"
+      "czas_s": 1700,
+      "czas_bez_ruchu_s": 701,
+      "opoznienie_s": 999,
+      "opoznienie_wzgl_typowego_s": 803,
+      "dlugosc_m": 10310,
+      "ratio": 2.425,
+      "poziom": "korek"
     },
     {
       "id": "od-czempinia-rondo-ak",
@@ -111,12 +111,12 @@
       "skad": "rondo Mikołajczyka (przy BP)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "To trasa, którą prowadzony jest objazd zamkniętego kierunku na moście Kęszyckiego. Z 4,8 km przypada 3,9 km na samą obwodnicę i 0,8 km na ul. Gostyńską. Punkt pośredni na obwodnicy gwarantuje, że pomiar dotyczy objazdu, a nie przejazdu przez miasto.",
-      "czas_s": 1477,
+      "czas_s": 1380,
       "czas_bez_ruchu_s": 268,
-      "opoznienie_s": 1209,
-      "opoznienie_wzgl_typowego_s": 1112,
+      "opoznienie_s": 1112,
+      "opoznienie_wzgl_typowego_s": 1034,
       "dlugosc_m": 4853,
-      "ratio": 5.511,
+      "ratio": 5.149,
       "poziom": "korek"
     },
     {
@@ -127,13 +127,13 @@
       "skad": "Plac 20 Października",
       "dokad": "Czmoń (DW434)",
       "uwaga": "",
-      "czas_s": 1080,
+      "czas_s": 1292,
       "czas_bez_ruchu_s": 631,
-      "opoznienie_s": 449,
-      "opoznienie_wzgl_typowego_s": 392,
+      "opoznienie_s": 661,
+      "opoznienie_wzgl_typowego_s": 604,
       "dlugosc_m": 11434,
-      "ratio": 1.712,
-      "poziom": "utrudnienia"
+      "ratio": 2.048,
+      "poziom": "korek"
     }
   ],
   "bledy": []
