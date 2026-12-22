@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-12-22T11:52:25+00:00",
-  "pobrano_lokalnie": "2026-12-22T12:52:25+01:00",
+  "pobrano_utc": "2026-12-22T12:32:38+00:00",
+  "pobrano_lokalnie": "2026-12-22T13:32:38+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 16,
-  "zdarzen_przy_trasach": 13,
+  "zdarzen_w_prostokacie": 13,
+  "zdarzen_przy_trasach": 11,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 539,
+    "zapytan": 540,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -50,36 +50,10 @@
         "432",
         "434"
       ],
-      "opoznienie_s": 1845,
+      "opoznienie_s": 916,
       "dlugosc_m": 3939,
       "od_kiedy": "2026-12-22T09:56:45Z",
-      "do_kiedy": "2026-12-22T13:25:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Stanisława Wojciechowskiego",
-      "do": "Kawcze",
-      "drogi": [],
-      "opoznienie_s": 812,
-      "dlugosc_m": 301,
-      "od_kiedy": "2026-12-22T08:07:45Z",
-      "do_kiedy": "2026-12-22T12:46:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Józefa Piłsudskiego",
-      "do": "Rondo Premiera Stanisława Mikołajczyka",
-      "drogi": [],
-      "opoznienie_s": 496,
-      "dlugosc_m": 728,
-      "od_kiedy": "2026-12-22T10:31:45Z",
-      "do_kiedy": "2026-12-22T12:14:45Z"
+      "do_kiedy": "2026-12-22T13:08:15Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
@@ -91,70 +65,67 @@
       "drogi": [
         "434"
       ],
-      "opoznienie_s": 359,
-      "dlugosc_m": 586,
+      "opoznienie_s": 878,
+      "dlugosc_m": 985,
       "od_kiedy": "2026-12-22T11:27:45Z",
-      "do_kiedy": "2026-12-22T12:18:45Z"
+      "do_kiedy": "2026-12-22T13:23:15Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 3,
-      "od": "Kadzewo (432)",
-      "do": "Śrem ul. Grunwaldzka (310) (432)",
-      "drogi": [
-        "432"
-      ],
-      "opoznienie_s": 318,
-      "dlugosc_m": 1017,
-      "od_kiedy": "2026-12-22T11:47:45Z",
-      "do_kiedy": "2026-12-22T12:11:45Z"
+      "od": "Poznańska / Księdza Jana Kajetańczyka",
+      "do": "Rondo Premiera Stanisława Mikołajczyka",
+      "drogi": [],
+      "opoznienie_s": 829,
+      "dlugosc_m": 1462,
+      "od_kiedy": "2026-12-22T10:31:45Z",
+      "do_kiedy": "2026-12-22T13:12:15Z"
     },
     {
       "opis": "Zatrzymany ruch drogowy",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 3,
-      "od": "Borgowo (434)",
-      "do": "Śrem ul. Gostyńska (432) (434)",
+      "od": "Stanisława Wojciechowskiego",
+      "do": "Kawcze",
+      "drogi": [],
+      "opoznienie_s": 464,
+      "dlugosc_m": 301,
+      "od_kiedy": "2026-12-22T08:07:45Z",
+      "do_kiedy": "2026-12-22T13:06:15Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Mechlin (432)",
+      "do": "Śrem ul. Piłsudskiego (434) (432)",
       "drogi": [
+        "432",
         "434"
       ],
-      "opoznienie_s": 276,
-      "dlugosc_m": 647,
-      "od_kiedy": "2026-12-22T11:47:15Z",
-      "do_kiedy": "2026-12-22T12:15:45Z"
-    },
-    {
-      "opis": "Zatrzymany ruch drogowy",
-      "kategoria": 6,
-      "kategoria_nazwa": "korek",
-      "waga": 3,
-      "od": "Gostyńska (Powstańców Wielkopolskich)",
-      "do": "Kilińskiego (Powstańców Wielkopolskich)",
-      "drogi": [
-        "432"
-      ],
-      "opoznienie_s": 162,
-      "dlugosc_m": 262,
-      "od_kiedy": "2026-12-22T11:47:45Z",
-      "do_kiedy": "2026-12-22T12:10:45Z"
+      "opoznienie_s": 238,
+      "dlugosc_m": 517,
+      "od_kiedy": "2026-12-22T11:55:45Z",
+      "do_kiedy": "2026-12-22T12:58:15Z"
     },
     {
       "opis": "Korek",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 2,
-      "od": "Śrem ul. Staszica (432)",
-      "do": "Śrem ul. Bora-Komorowskiego (432)",
+      "od": "Śrem ul. Bora-Komorowskiego (432)",
+      "do": "Śrem ul. 1 Maja (432)",
       "drogi": [
         "432"
       ],
-      "opoznienie_s": 182,
-      "dlugosc_m": 1013,
-      "od_kiedy": "2026-12-22T11:44:45Z",
-      "do_kiedy": "2026-12-22T12:10:45Z"
+      "opoznienie_s": 210,
+      "dlugosc_m": 808,
+      "od_kiedy": "2026-12-22T12:20:45Z",
+      "do_kiedy": "2026-12-22T12:51:15Z"
     },
     {
       "opis": "Korek",
@@ -166,10 +137,10 @@
       "drogi": [
         "432"
       ],
-      "opoznienie_s": 158,
-      "dlugosc_m": 779,
-      "od_kiedy": "2026-12-22T11:40:45Z",
-      "do_kiedy": "2026-12-22T12:10:45Z"
+      "opoznienie_s": 162,
+      "dlugosc_m": 763,
+      "od_kiedy": "2026-12-22T12:19:45Z",
+      "do_kiedy": "2026-12-22T12:51:15Z"
     },
     {
       "opis": "Roboty drogowe; Nowy układ robót drogowych",
