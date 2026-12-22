@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-12-22T06:34:23+00:00",
-  "pobrano_lokalnie": "2026-12-22T07:34:23+01:00",
+  "pobrano_utc": "2026-12-22T07:04:25+00:00",
+  "pobrano_lokalnie": "2026-12-22T08:04:25+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 11,
-  "zdarzen_przy_trasach": 9,
+  "zdarzen_w_prostokacie": 17,
+  "zdarzen_przy_trasach": 13,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 530,
+    "zapytan": 531,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -70,12 +70,12 @@
       "kategoria": 8,
       "kategoria_nazwa": "zamkniecie",
       "waga": 4,
-      "od": "Józefa Piłsudskiego",
-      "do": "Księdza Jerzego Popiełuszki",
+      "od": "Księdza Jerzego Popiełuszki",
+      "do": "Józefa Piłsudskiego",
       "drogi": [],
       "opoznienie_s": null,
       "dlugosc_m": 79,
-      "od_kiedy": "2026-07-31T08:11:30Z",
+      "od_kiedy": "2026-07-30T18:09:30Z",
       "do_kiedy": "",
       "obie_strony": true
     },
@@ -90,26 +90,81 @@
         "432",
         "434"
       ],
-      "opoznienie_s": 408,
-      "dlugosc_m": 2633,
+      "opoznienie_s": 548,
+      "dlugosc_m": 2727,
       "od_kiedy": "2026-12-22T06:24:15Z",
-      "do_kiedy": "2026-12-22T07:04:15Z"
+      "do_kiedy": "2026-12-22T07:32:45Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Nochowo (432)",
+      "do": "Śrem ul. Grunwaldzka (310) (432)",
+      "drogi": [
+        "432"
+      ],
+      "opoznienie_s": 466,
+      "dlugosc_m": 1482,
+      "od_kiedy": "2026-12-22T06:45:15Z",
+      "do_kiedy": "2026-12-22T07:25:45Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Tytusa Działyńskiego",
+      "do": "Rondo Powstańców Wielkopolskich",
+      "drogi": [],
+      "opoznienie_s": 323,
+      "dlugosc_m": 305,
+      "od_kiedy": "2026-12-22T06:48:45Z",
+      "do_kiedy": "2026-12-22T07:27:45Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Śrem ul. Gostyńska (434) (432)",
+      "do": "Śrem ul. Gostyńska (432)",
+      "drogi": [
+        "432"
+      ],
+      "opoznienie_s": 185,
+      "dlugosc_m": 800,
+      "od_kiedy": "2026-12-22T06:58:15Z",
+      "do_kiedy": "2026-12-22T07:22:45Z"
+    },
+    {
+      "opis": "Zatrzymany ruch drogowy",
+      "kategoria": 6,
+      "kategoria_nazwa": "korek",
+      "waga": 3,
+      "od": "Borgowo (434)",
+      "do": "Śrem ul. Gostyńska (432) (434)",
+      "drogi": [
+        "434"
+      ],
+      "opoznienie_s": 119,
+      "dlugosc_m": 605,
+      "od_kiedy": "2026-12-22T06:36:45Z",
+      "do_kiedy": "2026-12-22T07:29:45Z"
     },
     {
       "opis": "Korek",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
       "waga": 2,
-      "od": "Śrem ul. Gostyńska (434) (432)",
-      "do": "Śrem ul. Piłsudskiego (434) (432)",
-      "drogi": [
-        "432",
-        "434"
-      ],
-      "opoznienie_s": 170,
-      "dlugosc_m": 1314,
-      "od_kiedy": "2026-12-22T06:31:45Z",
-      "do_kiedy": "2026-12-22T06:54:15Z"
+      "od": "Śrem ul. Chełmońskiego (310)",
+      "do": "Śrem ul. Kilińskiego (432) (310)",
+      "drogi": [],
+      "opoznienie_s": 136,
+      "dlugosc_m": 791,
+      "od_kiedy": "2026-12-22T06:54:15Z",
+      "do_kiedy": "2026-12-22T07:23:45Z"
     },
     {
       "opis": "Roboty drogowe; Nowy układ robót drogowych",
@@ -117,12 +172,12 @@
       "kategoria_nazwa": "roboty",
       "waga": 0,
       "od": "Śrem ul. Astrowa (310)",
-      "do": "Śrem Al. Solidarności (310)",
+      "do": "Śrem ul. Chełmońskiego (310)",
       "drogi": [
         "310"
       ],
       "opoznienie_s": null,
-      "dlugosc_m": 15,
+      "dlugosc_m": 28,
       "od_kiedy": "2026-12-11T14:03:15Z",
       "do_kiedy": ""
     },
