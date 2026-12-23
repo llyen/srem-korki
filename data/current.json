@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-23T15:14:22+00:00",
-  "pobrano_lokalnie": "2026-12-23T16:14:22+01:00",
+  "pobrano_utc": "2026-12-23T15:24:23+00:00",
+  "pobrano_lokalnie": "2026-12-23T16:24:23+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 12008,
+    "zapytan": 12016,
     "budzet": 18500
   },
   "trasy": [
@@ -31,12 +31,12 @@
       "skad": "Czmoń (DW434)",
       "dokad": "Plac 20 Października",
       "uwaga": "",
-      "czas_s": 616,
+      "czas_s": 615,
       "czas_bez_ruchu_s": 556,
-      "opoznienie_s": 60,
+      "opoznienie_s": 59,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 10862,
-      "ratio": 1.108,
+      "ratio": 1.106,
       "poziom": "plynnie"
     },
     {
@@ -47,12 +47,12 @@
       "skad": "DW432 przy Lucinach (od Środy Wlkp.)",
       "dokad": "Plac 20 Października",
       "uwaga": "",
-      "czas_s": 442,
+      "czas_s": 441,
       "czas_bez_ruchu_s": 401,
-      "opoznienie_s": 41,
+      "opoznienie_s": 40,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 7127,
-      "ratio": 1.102,
+      "ratio": 1.1,
       "poziom": "plynnie"
     },
     {
@@ -63,12 +63,12 @@
       "skad": "DW434 przy Drzonku (od Dolska i Gostynia)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "",
-      "czas_s": 408,
+      "czas_s": 407,
       "czas_bez_ruchu_s": 306,
-      "opoznienie_s": 102,
+      "opoznienie_s": 101,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 5524,
-      "ratio": 1.333,
+      "ratio": 1.33,
       "poziom": "umiarkowanie"
     },
     {
@@ -79,12 +79,12 @@
       "skad": "DW432 przy Wyrzece (od Krzywinia)",
       "dokad": "rondo Mikołajczyka (przy BP)",
       "uwaga": "Most Kęszyckiego przepuszcza ruch wyłącznie w stronę Poznania, więc to jedyny kierunek, w którym da się nim jechać. Trasa przechodzi przez oba mosty: Kęszyckiego i Chosłowskiego. Punkt pośredni na wschodnim wylocie mostu Kęszyckiego gwarantuje, że pomiar dotyczy przejazdu przez remontowany most, a nie objazdu obwodnicą.",
-      "czas_s": 840,
+      "czas_s": 838,
       "czas_bez_ruchu_s": 619,
-      "opoznienie_s": 221,
+      "opoznienie_s": 219,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 9670,
-      "ratio": 1.357,
+      "ratio": 1.354,
       "poziom": "umiarkowanie"
     },
     {
