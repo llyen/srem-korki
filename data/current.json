@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-27T07:24:22+00:00",
-  "pobrano_lokalnie": "2026-12-27T08:24:22+01:00",
+  "pobrano_utc": "2026-12-27T07:34:21+00:00",
+  "pobrano_lokalnie": "2026-12-27T08:34:21+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 13840,
+    "zapytan": 13848,
     "budzet": 18500
   },
   "trasy": [
@@ -32,11 +32,11 @@
       "dokad": "Plac 20 Października",
       "uwaga": "",
       "czas_s": 550,
-      "czas_bez_ruchu_s": 555,
+      "czas_bez_ruchu_s": 556,
       "opoznienie_s": 0,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 10862,
-      "ratio": 0.991,
+      "ratio": 0.989,
       "poziom": "plynnie"
     },
     {
