@@ -1,14 +1,14 @@
 {
-  "pobrano_utc": "2026-12-28T10:52:27+00:00",
-  "pobrano_lokalnie": "2026-12-28T11:52:27+01:00",
+  "pobrano_utc": "2026-12-28T11:32:39+00:00",
+  "pobrano_lokalnie": "2026-12-28T12:32:39+01:00",
   "zrodlo": "TomTom Traffic Incidents API v5 (timeValidityFilter=present)",
   "bbox": "16.9056,52.0130,17.1182,52.2026",
   "promien_dopasowania_m": 250,
-  "zdarzen_w_prostokacie": 7,
+  "zdarzen_w_prostokacie": 6,
   "zdarzen_przy_trasach": 5,
   "zuzycie_miesieczne": {
     "miesiac": "2026-12",
-    "zapytan": 687,
+    "zapytan": 688,
     "budzet": 2200
   },
   "zdarzenia": [
@@ -40,20 +40,20 @@
       "obie_strony": true
     },
     {
-      "opis": "Korek",
+      "opis": "Zatrzymany ruch drogowy",
       "kategoria": 6,
       "kategoria_nazwa": "korek",
-      "waga": 2,
+      "waga": 3,
       "od": "Śrem ul. Szkolna (432)",
       "do": "Śrem ul. Gostyńska (434) (432)",
       "drogi": [
         "432",
         "434"
       ],
-      "opoznienie_s": 212,
-      "dlugosc_m": 1974,
-      "od_kiedy": "2026-12-28T10:41:15Z",
-      "do_kiedy": "2026-12-28T11:11:15Z"
+      "opoznienie_s": 170,
+      "dlugosc_m": 1207,
+      "od_kiedy": "2026-12-28T11:30:45Z",
+      "do_kiedy": "2026-12-28T11:51:15Z"
     },
     {
       "opis": "Roboty drogowe; Nowy układ robót drogowych",
