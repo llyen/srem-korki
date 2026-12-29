@@ -1,9 +1,9 @@
 {
-  "pobrano_utc": "2026-12-29T14:44:38+00:00",
-  "pobrano_lokalnie": "2026-12-29T15:44:38+01:00",
+  "pobrano_utc": "2026-12-29T14:54:24+00:00",
+  "pobrano_lokalnie": "2026-12-29T15:54:24+01:00",
   "zrodlo": "TomTom Routing API (traffic=true)",
   "zuzycie_miesieczne": {
-    "zapytan": 15136,
+    "zapytan": 15144,
     "budzet": 18500
   },
   "trasy": [
@@ -47,12 +47,12 @@
       "skad": "DW432 przy Lucinach (od Środy Wlkp.)",
       "dokad": "Plac 20 Października",
       "uwaga": "",
-      "czas_s": 444,
+      "czas_s": 445,
       "czas_bez_ruchu_s": 401,
-      "opoznienie_s": 43,
+      "opoznienie_s": 44,
       "opoznienie_wzgl_typowego_s": 0,
       "dlugosc_m": 7127,
-      "ratio": 1.107,
+      "ratio": 1.11,
       "poziom": "plynnie"
     },
     {
@@ -63,13 +63,13 @@
       "skad": "DW434 przy Drzonku (od Dolska i Gostynia)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "",
-      "czas_s": 424,
+      "czas_s": 561,
       "czas_bez_ruchu_s": 306,
-      "opoznienie_s": 118,
-      "opoznienie_wzgl_typowego_s": 0,
+      "opoznienie_s": 255,
+      "opoznienie_wzgl_typowego_s": 176,
       "dlugosc_m": 5524,
-      "ratio": 1.386,
-      "poziom": "umiarkowanie"
+      "ratio": 1.833,
+      "poziom": "utrudnienia"
     },
     {
       "id": "od-leszna-most-bp",
@@ -79,13 +79,13 @@
       "skad": "DW432 przy Wyrzece (od Krzywinia)",
       "dokad": "rondo Mikołajczyka (przy BP)",
       "uwaga": "Most Kęszyckiego przepuszcza ruch wyłącznie w stronę Poznania, więc to jedyny kierunek, w którym da się nim jechać. Trasa przechodzi przez oba mosty: Kęszyckiego i Chosłowskiego. Punkt pośredni na wschodnim wylocie mostu Kęszyckiego gwarantuje, że pomiar dotyczy przejazdu przez remontowany most, a nie objazdu obwodnicą.",
-      "czas_s": 943,
-      "czas_bez_ruchu_s": 713,
-      "opoznienie_s": 230,
-      "opoznienie_wzgl_typowego_s": 1,
-      "dlugosc_m": 10129,
-      "ratio": 1.323,
-      "poziom": "umiarkowanie"
+      "czas_s": 940,
+      "czas_bez_ruchu_s": 619,
+      "opoznienie_s": 321,
+      "opoznienie_wzgl_typowego_s": 119,
+      "dlugosc_m": 9670,
+      "ratio": 1.519,
+      "poziom": "utrudnienia"
     },
     {
       "id": "od-czempinia-rondo-ak",
@@ -111,12 +111,12 @@
       "skad": "rondo Mikołajczyka (przy BP)",
       "dokad": "Gostyńska × Staszica",
       "uwaga": "To trasa, którą prowadzony jest objazd zamkniętego kierunku na moście Kęszyckiego. Z 4,8 km przypada 3,9 km na samą obwodnicę i 0,8 km na ul. Gostyńską. Punkt pośredni na obwodnicy gwarantuje, że pomiar dotyczy objazdu, a nie przejazdu przez miasto.",
-      "czas_s": 1304,
+      "czas_s": 1095,
       "czas_bez_ruchu_s": 268,
-      "opoznienie_s": 1036,
-      "opoznienie_wzgl_typowego_s": 989,
+      "opoznienie_s": 827,
+      "opoznienie_wzgl_typowego_s": 817,
       "dlugosc_m": 4853,
-      "ratio": 4.866,
+      "ratio": 4.086,
       "poziom": "korek"
     },
     {
@@ -127,12 +127,12 @@
       "skad": "Plac 20 Października",
       "dokad": "Czmoń (DW434)",
       "uwaga": "",
-      "czas_s": 624,
-      "czas_bez_ruchu_s": 563,
-      "opoznienie_s": 61,
-      "opoznienie_wzgl_typowego_s": 1,
-      "dlugosc_m": 10898,
-      "ratio": 1.108,
+      "czas_s": 654,
+      "czas_bez_ruchu_s": 610,
+      "opoznienie_s": 44,
+      "opoznienie_wzgl_typowego_s": 0,
+      "dlugosc_m": 10746,
+      "ratio": 1.072,
       "poziom": "plynnie"
     }
   ],
